@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marta Lofi — Escenografia, vestuari i visuals</title>
+<meta name="description" content="Marta Lofi — escenògrafa, figurinista i artista visual. Escenografia, vestuari, visuals i instal·lacions. Barcelona.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Marta Lofi — Escenografia, vestuari i visuals">
+<meta property="og:description" content="Marta Lofi — escenògrafa, figurinista i artista visual. Escenografia, vestuari, visuals i instal·lacions. Barcelona.">
+<meta property="og:image" content="https://martalofi.com/img/social.jpg">
+<meta property="og:url" content="https://martalofi.com/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  @font-face{font-family:"Inter";src:url(fonts/InterVariable.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#111;background:#fff}
+  .banner{background:#ffe9a8;padding:6px 16px;font-size:13px;text-align:center}
+  header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding:14px 24px;border-bottom:2px solid #111;position:sticky;top:0;background:#fff;z-index:5}
+  header .logo{font-weight:700;letter-spacing:.15em;text-decoration:none;color:#111}
+  nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  nav a{color:#111;text-decoration:none;padding:2px 0;border-bottom:2px solid transparent}
+  nav a.on{border-color:#111;font-weight:600}
+  .lang button{border:1px solid #111;background:#fff;padding:2px 8px;cursor:pointer;font:inherit;font-size:13px}
+  .lang button.on{background:#111;color:#fff}
+  main{max-width:1100px;margin:0 auto;padding:28px 24px 80px}
+  h1{font-size:34px;margin:0 0 6px}
+  h2{font-size:22px;margin:40px 0 12px;border-bottom:1px solid #111;padding-bottom:4px}
+  .lead{font-size:20px;max-width:760px}
+  .note{background:#f3f3f3;border-left:4px solid #999;padding:8px 12px;font-size:13px;margin:12px 0;color:#444}
+  .ph{background:repeating-linear-gradient(45deg,#eee,#eee 10px,#e3e3e3 10px,#e3e3e3 20px);display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;color:#555;padding:8px;aspect-ratio:4/3;border:1px solid #ccc;position:relative}
+  .ph.video{aspect-ratio:16/9;background:#222;color:#ddd;border-color:#222}
+  .ph.video::before{content:"▶";position:absolute;font-size:34px;opacity:.5;top:30%}
+  .ph.hero{aspect-ratio:21/9}
+  .pic{aspect-ratio:4/3;background:#eee;overflow:hidden}
+  .pic img{width:100%;height:100%;object-fit:cover;display:block}
+  .pic.hero{aspect-ratio:21/9}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+  .card{text-decoration:none;color:inherit;display:block}
+  .card .t{font-weight:600;margin-top:6px}
+  .card .m{font-size:13px;color:#555}
+  .sala{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;align-items:start;margin-bottom:18px}
+  .sala img{width:100%;display:block;border:1px solid #ccc}
+  .hero-video{width:100%;aspect-ratio:21/9;object-fit:cover;display:block;background:#000}
+  .pic.hero{position:relative}
+  .pic .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff;font-size:42px;text-shadow:0 0 12px #000}
+  .tag{display:inline-block;font-size:11px;border:1px solid #111;padding:0 6px;margin-right:4px;border-radius:9px}
+  .tag.u{background:#111;color:#fff}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+  .filters button{border:1px solid #111;background:#fff;padding:4px 12px;cursor:pointer;font:inherit;border-radius:14px}
+  .filters button.on{background:#111;color:#fff}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  @media(max-width:700px){.two{grid-template-columns:1fr}}
+  .tl{border-left:2px solid #111;margin-left:6px}
+  .tl div{padding:0 0 14px 16px;position:relative}
+  .tl div::before{content:"";position:absolute;left:-6px;top:7px;width:10px;height:10px;background:#111;border-radius:50%}
+  .tl b{display:inline-block;min-width:96px}
+  table{border-collapse:collapse;width:100%;font-size:14px}
+  td,th{border-bottom:1px solid #ddd;padding:6px 8px;text-align:left}
+  a.back{font-size:14px}
+  footer{border-top:2px solid #111;padding:20px 24px;font-size:14px;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #111}
+  .split a{padding:36px 20px;text-decoration:none;color:#111;display:block}
+  .split a:first-child{border-right:1px solid #111}
+  .split a:hover{background:#111;color:#fff}
+  .split b{font-size:24px;display:block}
+
+  /* ===== DISSENY C · CASCADA ===== */
+  body{font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;background:#fff;font-size:13px;letter-spacing:.01em}
+  .banner,.note{display:none}
+  header{border:0;background:#fff;padding:16px 28px;font-size:12px}
+  header .logo{font-size:12px;letter-spacing:.1em}
+  nav{gap:6px 30px;font-size:12px}
+  nav a{border:0}nav a.on{font-weight:400;text-decoration:underline;text-underline-offset:5px}
+  .lang button{border:0;background:none;font-size:12px;padding:0 3px;color:#777}.lang button.on{background:none;color:#111;text-decoration:underline;text-underline-offset:4px}
+  main{max-width:1240px}
+  h1{font-size:46px;font-weight:500;letter-spacing:-.035em;line-height:1}
+  h2{font-size:12px;text-transform:uppercase;letter-spacing:.07em;font-weight:600;border:0;margin:46px 0 12px}
+  .lead{font-size:18px;line-height:1.4}
+  .pic{border:5px solid #fff;box-shadow:0 3px 14px #0002;background:#fff}
+  .pic.hero{border:0;box-shadow:none}
+  .grid{gap:28px 24px}.grid .card:nth-child(even){margin-top:36px}
+  .card .t{font-weight:500;font-size:13px}.card .m{font-size:12px}
+  .tag{border-color:#999;color:#444}.tag.u{background:none;color:#111;border-color:#111}
+  footer{border:0;font-size:12px;color:#555}
+  .filters button,.lang button{border-radius:0}
+  .casc{position:relative;height:920px;margin:-12px -8px 0}
+  .casc .cf{position:absolute;width:240px;display:block;transition:transform .25s,opacity .25s;color:#111;text-decoration:none}
+  .casc .cf img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;border:5px solid #fff;box-shadow:0 3px 14px #0003;background:#fff}
+  .casc .cf span{position:absolute;left:0;top:100%;margin-top:6px;white-space:nowrap;opacity:0;font-size:12px;background:#fff;padding:1px 5px;transition:opacity .2s}
+  .casc .cf:hover{z-index:200!important;transform:scale(1.07)}.casc .cf:hover span{opacity:1}
+  .casc .cf.dim{opacity:.15}
+  .casc .vid{position:absolute;right:1%;top:1%;width:360px;z-index:1}
+  .casc .vid .hero-video,.casc .vid img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border:5px solid #fff;box-shadow:0 3px 14px #0003;background:#000}
+  .casc .vid .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff;font-size:34px;text-shadow:0 0 10px #000}
+  .casc .lab{position:absolute;z-index:300;font-size:13px;text-decoration:none;color:#111;background:#fff;padding:1px 6px 1px 0}.casc .lab:hover{text-decoration:underline;text-underline-offset:4px}
+  .tagline{font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin:4px 0 0}
+  @media(max-width:760px){
+    .casc{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0}
+    .casc .cf,.casc .vid,.casc .lab{position:static;width:auto;left:auto;top:auto}
+    .casc .vid{grid-column:1/-1}.casc .lab{grid-column:1/-1;margin-top:14px;font-size:14px}
+    .casc .cf img{height:auto}.casc .cf span{position:static;opacity:1;display:block;margin:4px 0 0;padding:0;background:none}
+    h1{font-size:34px}.grid .card:nth-child(even){margin-top:0}
+  }
+
+  /* tipografia Futura per a títols i menú */
+  :root{--fut:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif}
+  nav,nav a{font-family:var(--fut);font-size:18px;letter-spacing:.02em}
+  nav{gap:6px 34px}
+  header .logo{font-family:var(--fut);font-size:15px;letter-spacing:.14em}
+  h1{font-family:var(--fut);font-weight:500;letter-spacing:-.01em}
+  .casc .lab{font-family:var(--fut);font-size:22px;letter-spacing:.01em}
+  @media(max-width:760px){nav,nav a{font-size:16px}.casc .lab{font-size:19px}}
+
+  .casc .lab{text-transform:uppercase;color:#39ff14;font-size:24px;letter-spacing:.06em;font-weight:500;background:none;padding:0;text-shadow:0 0 1px #39ff14}
+  .casc .lab:hover{text-decoration:none;text-shadow:0 0 12px #39ff14,0 0 1px #39ff14}
+  @media(max-width:760px){.casc .lab{font-size:20px}}
+
+  /* ===== FITXA DE PROJECTE · estil Inner Echo ===== */
+  .pj a.back{font-size:12px;color:#111;text-decoration:none;letter-spacing:.04em}
+  .pj-top{display:grid;grid-template-columns:36% 20% 1fr;gap:0 28px;margin:26px 0 34px;align-items:start}
+  .pj-title .arr{display:block;font-size:15px;margin-bottom:14px}
+  .pj-title h1{font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:clamp(40px,6.4vw,92px);line-height:.95;font-weight:500;letter-spacing:-.045em;margin:0}
+  .pj-meta{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:12px;margin:0;padding-top:30px}
+  .pj-meta dt{color:#888}.pj-meta dd{margin:0}
+  .pj-desc{font-size:13px;line-height:1.45;padding-top:30px;columns:2;column-gap:28px}
+  .pj-desc p{margin:0 0 .8em}
+  .pj-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .pj-pair.one{grid-template-columns:1fr 1fr}.pj-pair.one figure:only-child{grid-column:1}
+  .pj figure{margin:0}.pj figure img{width:100%;aspect-ratio:5/4;object-fit:cover;display:block;background:#eee}
+  .pj figure.ph{aspect-ratio:5/4}
+  .pj figcaption{font-size:11px;color:#555;margin:6px 0 22px}
+  .pj-cred{margin-top:46px;border-top:1px solid #111;padding-top:12px}
+  .pj-cred .lbl{font-size:12px;letter-spacing:.04em}
+  .pj-cred .txt{grid-column:3;font-size:13px;line-height:1.5;columns:2;column-gap:28px}
+  .pj h2{margin-top:56px}
+  @media(max-width:760px){.pj-top{grid-template-columns:1fr;gap:18px}.pj-meta,.pj-desc{padding-top:0}.pj-desc,.pj-cred .txt{columns:1}.pj-pair{grid-template-columns:1fr}.pj-cred .txt{grid-column:1}}
+
+  /* ===== PÀGINES DE SECCIÓ · imatges grosses ===== */
+  .big{display:grid;grid-template-columns:1fr 1fr;gap:38px 12px;margin-top:8px}
+  .big a{color:#111;text-decoration:none;display:block}
+  .big img{width:100%;aspect-ratio:5/4;object-fit:cover;display:block;background:#eee;transition:opacity .2s}
+  .big a:hover img{opacity:.85}
+  .big .ph{aspect-ratio:5/4}
+  .big .cap{display:grid;grid-template-columns:34px 1fr auto;gap:8px;margin-top:9px;font-size:12px;color:#555;align-items:baseline}
+  .big .cap b{font-weight:500;font-size:16px;color:#111}
+  .sec-head{margin-bottom:30px}.sec-head .pj-desc{padding-top:30px;columns:1;font-size:14px;max-width:420px}
+  .sec-head h1{font-size:clamp(36px,5.4vw,78px)}
+  .sec-head .pj-title .arr{margin-bottom:12px}
+  @media(max-width:760px){.big{grid-template-columns:1fr}.big .cap{grid-template-columns:30px 1fr}.big .cap span:last-child{display:none}}
+
+  /* ===== PORTADA 3D · pila de plans ===== */
+  main.home{max-width:none;padding:0}
+  .stage{position:relative;height:calc(100vh - 62px);min-height:600px;overflow:hidden;perspective:1700px;perspective-origin:45% 50%;background:#fff}
+  .deck{position:absolute;inset:0;transform-style:preserve-3d}
+  .deck .d{position:absolute;left:0;top:0;display:block;transform-origin:left center;transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .5s;will-change:transform}
+  .deck.init .d{transition:none}
+  .deck .d img{width:100%;height:100%;object-fit:cover;display:block;box-shadow:0 10px 40px #0003;background:#eee;transition:filter .3s}
+  .deck:hover .d:not(:hover) img{filter:grayscale(.75) brightness(1.1)}
+  .dcap{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-family:var(--fut);text-transform:uppercase;letter-spacing:.08em;font-size:15px;pointer-events:none;white-space:nowrap;z-index:500}
+  .pills{position:absolute;right:22px;bottom:22px;display:flex;flex-direction:column;align-items:flex-end;gap:6px;z-index:600}
+  .pills button,.vtoggle a{font-family:var(--fut);text-transform:uppercase;letter-spacing:.06em;font-size:12px;border:1px solid #ddd;background:#f2f2f2;color:#555;padding:7px 14px;border-radius:16px;cursor:pointer;text-decoration:none}
+  .pills button sup{font-size:9px;margin-left:3px;color:#999}
+  .pills button.on{background:#39ff14;border-color:#39ff14;color:#111}
+  .pills button:hover,.vtoggle a:hover{border-color:#111;color:#111}
+  .vtoggle{position:absolute;left:22px;bottom:22px;display:flex;gap:6px;z-index:600}
+  .vtoggle a.on{background:#111;color:#fff;border-color:#111}
+  .deck-m{display:none;padding:18px 20px}
+  @media(max-width:760px){.stage{display:none}.deck-m{display:block}}
+
+  /* ===== TIPOGRAFIA · grotesca negreta amb gra + màquina d'escriure ===== */
+  :root{--fut:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:"Courier Prime","American Typewriter","Courier New",Courier,monospace}
+  h1,.pj-title h1,.sec-head h1{font-weight:700;letter-spacing:-.055em;text-transform:lowercase;filter:url(#ink)}
+  header .logo{font-weight:800;letter-spacing:.08em;filter:url(#inks)}
+  nav,nav a{font-weight:700;letter-spacing:-.01em;font-size:19px;filter:url(#inks)}
+  .casc .lab{font-weight:800;letter-spacing:.03em;font-size:26px;filter:url(#ink)}
+  .big .cap b,.card .t{font-weight:700;letter-spacing:-.02em}
+  .big .cap b{filter:url(#inks)}
+  .pj-meta,.pj-desc,.pj-cred .txt,.pj-cred .lbl,.big .cap,.big .cap span,.tagline,.card .m,footer,.lead,.pj figcaption,.sala+*,.sec-head .pj-desc{font-family:var(--mono)}
+  .pj-meta,.pj-desc,.pj-cred .txt{font-size:12px;line-height:1.55}
+  .sec-head .pj-desc{font-size:13px}
+  .lead{font-size:15px;line-height:1.55}
+  .casc .cf span{font-family:var(--mono)}
+
+  /* ===== TIPOGRAFIA v3 · grotesca gran, majúscules, interlineat molt tancat ===== */
+  :root{--fut:"Helvetica Neue","Neue Haas Grotesk Text Pro",Helvetica,Arial,sans-serif;--mono:"Helvetica Neue",Helvetica,Arial,sans-serif}
+  h1,.pj-title h1,.sec-head h1{font-weight:500;text-transform:uppercase;letter-spacing:-.04em;line-height:.86;filter:none}
+  .pj-title h1{font-size:clamp(46px,8.2vw,124px)}
+  .sec-head h1{font-size:clamp(44px,7.4vw,112px)}
+  h1{font-size:clamp(40px,6vw,88px)}
+  header .logo{font-weight:500;letter-spacing:.02em;filter:none;font-size:14px;text-transform:uppercase}
+  nav,nav a{font-weight:500;letter-spacing:0;font-size:14px;text-transform:uppercase;filter:none}
+  nav{gap:6px 26px}
+  nav a.on{text-decoration:none;border-bottom:2px solid #111}
+  .casc .lab{font-weight:500;letter-spacing:-.02em;font-size:30px;filter:none}
+  .big .cap b{font-weight:500;letter-spacing:-.01em;filter:none;font-size:17px;text-transform:uppercase}
+  .card .t{font-weight:500}
+  .pj-meta,.pj-desc,.pj-cred .txt,.pj-cred .lbl,.big .cap,.big .cap span,.tagline,.card .m,footer,.lead,.pj figcaption,.sec-head .pj-desc,.casc .cf span{font-family:var(--mono)}
+  .pj-meta,.pj-desc,.pj-cred .txt{font-size:12px;line-height:1.4}
+  .pj-meta dt,.pj figcaption,.big .cap span{color:#999}
+  .sec-head .pj-desc{font-size:13px;line-height:1.4}
+  .lead{font-size:18px;line-height:1.3;letter-spacing:-.01em}
+  .tagline{font-size:12px;text-transform:uppercase}
+
+  .pj-top .pj-title{grid-column:1/-1;margin-bottom:26px}
+  .pj-top .pj-meta{grid-column:2;padding-top:0}
+  .pj-top .pj-desc{grid-column:3;padding-top:0}
+  .sec-head .pj-desc{padding-top:0}
+  @media(max-width:760px){.pj-top .pj-meta,.pj-top .pj-desc{grid-column:1}}
+
+  /* ===== PORTADA · CERCLE ===== */
+  .ring{position:relative;height:calc(100vh - 62px);min-height:580px;overflow:hidden;background:#fff}
+  .ri{position:absolute;left:0;top:0;display:block;will-change:transform}
+  .ri img{width:100%;height:100%;object-fit:cover;display:block;border:4px solid #fff;box-shadow:0 4px 18px #0002;background:#eee}
+  .rc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;z-index:300}
+  .rc a{display:block;color:#39ff14;font-weight:500;text-transform:uppercase;font-size:clamp(20px,3vw,42px);line-height:.95;letter-spacing:-.03em;text-decoration:none;margin:6px 0}
+  .rc a:hover{text-shadow:0 0 14px #39ff14}
+  .rmode{position:absolute;top:14px;right:22px;display:flex;gap:6px;z-index:400}
+  .rmode button{font:inherit;text-transform:uppercase;letter-spacing:.04em;font-size:11px;border:1px solid #ccc;background:#fff;color:#555;padding:5px 12px;border-radius:14px;cursor:pointer}
+  .rmode button.on{background:#111;border-color:#111;color:#fff}
+  .rcount{position:absolute;right:24px;bottom:20px;font-size:12px;letter-spacing:.04em;z-index:400}
+  .rhint{position:absolute;left:24px;bottom:20px;font-size:12px;letter-spacing:.04em;text-transform:uppercase;z-index:400}
+  .casc .rmode{top:0;right:10px}
+
+  .ring.flat .rc a{font-size:clamp(16px,2.1vw,28px)}
+
+  .ring .rc{top:44%}
+  .ring.flat .ri img{border:0;box-shadow:none}
+
+  .ring.flat .rc{top:47%}
+
+  /* ===== imatges sense retallar ===== */
+  .pj figure img,.big img{aspect-ratio:auto;height:auto;object-fit:contain;background:transparent}
+  .pj-pair{align-items:start}
+  .big{align-items:start}
+
+  /* portades de secció: format horitzontal 3:2 (com Huecas / Ocells) */
+  .big img{aspect-ratio:3/2;height:auto;object-fit:cover;background:#eee}
+  .big .ph{aspect-ratio:3/2}
+
+  /* Urati: foto de l'equip sencera i més petita */
+  .two>div:first-child .pic{aspect-ratio:auto;background:none!important;max-width:340px!important;width:100%}
+  .two>div:first-child .pic img{height:auto!important;aspect-ratio:auto!important;object-fit:contain!important}
+
+  /* meta de la peça: sense etiquetes, amb jerarquia gràfica */
+  .pj-meta{display:flex!important;flex-direction:column;align-items:flex-start;gap:10px}
+  .pj-meta .m-y{font-size:clamp(34px,4vw,56px);font-weight:500;letter-spacing:-.04em;line-height:.9}
+  .pj-meta .m-r{font-size:15px;font-weight:700;line-height:1.2}
+  .pj-meta .m-c span{display:inline-block;border:1.5px solid #111;border-radius:99px;padding:3px 11px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;font-weight:500}
+  .pj-meta .m-w{font-size:13px;font-weight:500}
+  .pj-meta .m-l{font-size:12px;color:#777;line-height:1.4;border-left:2px solid #39ff14;padding-left:9px}
+
+  /* ===== SOBRE MI ===== */
+  .ab .pj-title{margin-bottom:34px}
+  .ab-top{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px 28px;align-items:start;margin-bottom:56px}
+  .ab-top .pic{aspect-ratio:auto;background:none}.ab-top .pic img{height:auto;object-fit:contain}
+  .ab-id{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+  .ab-id .m-y{font-size:clamp(34px,4vw,56px);font-weight:500;letter-spacing:-.04em;line-height:.9;text-transform:uppercase}
+  .ab-id .m-r{font-size:15px;font-weight:700}.ab-id .m-w{font-size:13px;font-weight:500}
+  .ab-id .m-c{display:flex;flex-wrap:wrap;gap:6px}
+  .ab-id .m-c span{border:1.5px solid #111;border-radius:99px;padding:3px 11px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;font-weight:500}
+  .ab-st p{margin:0;font-size:clamp(18px,1.9vw,26px);line-height:1.2;font-weight:500;letter-spacing:-.02em}
+  .ab-sec{display:grid;grid-template-columns:1fr 2fr;gap:12px 28px;border-top:1px solid #111;padding:14px 0 38px}
+  .ab-sec .lbl{font-size:12px;letter-spacing:.04em;text-transform:uppercase;font-weight:500}
+  .ab-body p{margin:0;font-size:14px;line-height:1.5;max-width:640px}
+  .ab-body p.ab-big{font-size:clamp(18px,2vw,28px);line-height:1.15;font-weight:500;letter-spacing:-.02em}
+  .ab-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+  .ab-row{display:grid;grid-template-columns:84px 1fr;gap:10px;font-size:13px;line-height:1.4;padding:0 0 14px}
+  .ab-row>span{font-weight:700}.ab-row small{display:block;color:#777;font-size:12px}
+  .ab summary{cursor:pointer;font-weight:500;font-size:14px}.ab details p{margin-top:10px;font-size:13px;max-width:640px}
+  @media(max-width:760px){.ab-top,.ab-sec,.ab-cols{grid-template-columns:1fr}.ab-top .pic{max-width:300px}}
+
+  .ab-top .pic{max-width:300px}
+
+  /* ===== mons (portada) i blocs de secció ===== */
+  .rdown{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#111;text-decoration:none;z-index:400;border-bottom:1.5px solid #111;padding-bottom:2px}
+  .mons{padding:70px 24px 40px;max-width:1500px;margin:0 auto}
+  .mons-h{font-size:clamp(44px,7.4vw,112px);font-weight:500;text-transform:uppercase;letter-spacing:-.04em;line-height:.86;margin:0 0 50px}
+  .mon{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px 28px;border-top:1px solid #111;padding:18px 0 56px;color:#111;text-decoration:none}
+  .mon-t span{font-size:12px;color:#777}
+  .mon-t h3{margin:6px 0 0;font-size:clamp(30px,3.6vw,56px);font-weight:500;text-transform:uppercase;letter-spacing:-.04em;line-height:.9}
+  .mon-x p{margin:0 0 12px;font-size:13px;line-height:1.5;max-width:460px}.mon-x .mon-l{font-size:clamp(17px,1.7vw,24px);line-height:1.15;font-weight:500;letter-spacing:-.02em}
+  .mon-s{font-size:12px;color:#777;margin-top:16px}.mon-go{font-size:12px;text-transform:uppercase;letter-spacing:.05em;margin-top:6px;border-bottom:1.5px solid #39ff14;display:inline-block}
+  .mon-i img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;transition:opacity .2s}.mon:hover .mon-i img{opacity:.85}
+  .world{margin-bottom:50px;padding-top:6px}
+  .w-stats{display:flex;gap:26px}.w-stats div{display:flex;flex-direction:column}
+  .w-stats b{font-size:clamp(34px,4vw,56px);font-weight:500;letter-spacing:-.04em;line-height:.9}.w-stats span{font-size:12px;color:#777;margin-top:4px}
+  .w-lead{font-size:clamp(18px,2vw,28px);line-height:1.15;font-weight:500;letter-spacing:-.02em}
+  .w-p{font-size:13px;line-height:1.5}
+  @media(max-width:760px){.mon{grid-template-columns:1fr}}
+
+  .sec-head .pj-desc:empty,.sec-head .pj-desc p:empty{display:none}
+
+  .ur-team .pic{aspect-ratio:auto;background:none;max-width:340px}.ur-team .pic img{height:auto;object-fit:contain}
+
+  .ur-team{display:grid;grid-template-columns:340px auto;gap:28px;align-items:end;justify-content:start;margin-top:10px}
+  @media(max-width:760px){.ur-team{grid-template-columns:1fr}}
+
+  /* ===== verd fluor: només als anys (marcador) i al menú actiu ===== */
+  .yr,.pj-meta .m-y{background:#39ff14;color:#111;padding:0 .14em;font-style:normal;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+  .pj-meta .m-y{display:inline-block;padding:.04em .12em .02em}
+  .big .cap .yr{padding:1px 6px;font-size:11px;color:#111}
+  nav a.on{border-bottom:4px solid #39ff14!important}
+
+  /* verd fluor: només l'any gran de les capçaleres, com a color de lletra */
+  .yr,.big .cap .yr{background:none!important;color:inherit!important;padding:0!important;font-size:inherit!important}
+  .pj-meta .m-y{background:none!important;color:#39ff14!important;padding:0!important}
+  .world .w-stats b{color:#39ff14}
+  nav a.on{border-bottom:2px solid #111!important}
+
+  .rc a{color:#25e30c!important}.rc a:hover{text-shadow:0 0 14px #25e30c}
+
+  /* portades de secció: sense separacions, títol i any en verd fluor sobre la imatge al passar el ratolí */
+  .big{gap:0!important}
+  .big a{position:relative;overflow:hidden}
+  .big a::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,#0008);opacity:0;transition:opacity .25s;pointer-events:none}
+  .big .cap{position:absolute;left:18px;right:18px;bottom:16px;margin:0!important;display:flex!important;justify-content:space-between;align-items:baseline;gap:14px;opacity:0;transition:opacity .25s;z-index:2;pointer-events:none;color:#39ff14}
+  .big .cap b{color:#39ff14!important;font-size:clamp(18px,2vw,28px)!important;font-weight:500;text-transform:uppercase;letter-spacing:-.03em;line-height:.95}
+  .big .cap>span:first-child{display:none}
+  .big .cap>span:last-child{font-size:0;color:#39ff14}
+  .big .cap>span .yr{font-size:clamp(14px,1.2vw,18px)!important;color:#39ff14!important;font-weight:500}
+  .big a:hover .cap,.big a:hover::after{opacity:1}
+  .big a:hover img{opacity:1!important}
+  @media(hover:none){.big .cap,.big a::after{opacity:1}}
+
+  /* títols al mig de la imatge i més grans */
+  .big a::after{inset:0!important;height:auto!important;background:rgba(0,0,0,.32)!important}
+  .big .cap{inset:0!important;left:0!important;right:0!important;bottom:0!important;display:flex!important;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px;padding:0 8%}
+  .big .cap b{font-size:clamp(28px,3.8vw,58px)!important;line-height:.92}
+  .big .cap>span .yr{font-size:clamp(16px,1.7vw,24px)!important}
+
+  /* creus fines a les cantonades per separar lleugerament les portades */
+  .big a{padding:14px;background:linear-gradient(#111,#111) 0 0/10px 1px no-repeat,linear-gradient(#111,#111) 0 0/1px 10px no-repeat,linear-gradient(#111,#111) 100% 0/10px 1px no-repeat,linear-gradient(#111,#111) 100% 0/1px 10px no-repeat,linear-gradient(#111,#111) 0 100%/10px 1px no-repeat,linear-gradient(#111,#111) 0 100%/1px 10px no-repeat,linear-gradient(#111,#111) 100% 100%/10px 1px no-repeat,linear-gradient(#111,#111) 100% 100%/1px 10px no-repeat}
+  .big a::after{inset:14px!important}
+  .big .cap{inset:14px!important}
+
+  /* creus blanques a les unions, imatges sense separació */
+  .big a{padding:0!important;background:none!important}
+  .big a::before{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(#fff,#fff) 0 0/10px 1px no-repeat,linear-gradient(#fff,#fff) 0 0/1px 10px no-repeat,linear-gradient(#fff,#fff) 100% 0/10px 1px no-repeat,linear-gradient(#fff,#fff) 100% 0/1px 10px no-repeat,linear-gradient(#fff,#fff) 0 100%/10px 1px no-repeat,linear-gradient(#fff,#fff) 0 100%/1px 10px no-repeat,linear-gradient(#fff,#fff) 100% 100%/10px 1px no-repeat,linear-gradient(#fff,#fff) 100% 100%/1px 10px no-repeat}
+  .big a::after{inset:0!important}
+  .big .cap{inset:0!important}
+
+  .pj-desc.short{columns:1!important;font-size:14px;line-height:1.5;max-width:520px}
+
+  .pj-meta .m-y{font-size:clamp(22px,2.3vw,32px)!important;letter-spacing:-.03em}
+
+  .pj-pair.v{grid-template-columns:repeat(3,1fr)}@media(max-width:760px){.pj-pair.v{grid-template-columns:1fr 1fr}}
+
+  .ur-head{display:grid;grid-template-columns:300px 1fr 1fr;gap:24px 32px;align-items:start;margin-top:14px}
+  .ur-years{margin-bottom:12px;line-height:1}
+  .ur-years b{display:block;font-size:clamp(15px,1.4vw,19px);font-weight:500;letter-spacing:-.01em;color:#25e30c}
+  .ur-years span{display:block;font-size:11px;color:#777;margin-top:4px}
+  .ur-head .ur-ph .pic{aspect-ratio:auto!important;background:none;max-width:300px!important}.ur-head .ur-ph .pic img{height:auto!important;object-fit:contain}
+  .ur-head .w-lead{margin:0}.ur-head .w-p{margin:0}
+  .ur-names{margin-top:18px;display:grid;gap:6px}
+  .ur-names div{font-size:14px;line-height:1.15}.ur-names b{font-weight:500;margin-right:8px}.ur-names small{font-size:11.5px;color:#777}
+  .ur-names a{margin-top:6px;font-size:12px;color:#111;text-decoration:none}
+  @media(max-width:900px){.ur-head{grid-template-columns:1fr}.ur-head .ur-ph .pic{max-width:260px!important}}
+
+  .ur-names .ur-som{margin:0 0 4px;font-size:12px;color:#777}
+
+  .ab-st p{font-size:clamp(15px,1.35vw,19px)!important;line-height:1.3!important;margin:0 0 .8em!important}
+
+  .ab-top .pic{border:0!important;box-shadow:none!important;background:none!important;aspect-ratio:auto!important;border-radius:0!important}
+  .ab-top .pic img{width:100%!important;height:auto!important;object-fit:contain!important;border-radius:0!important}
+
+  .ab-top .pic{aspect-ratio:1/1!important;overflow:hidden}
+  .ab-top .pic img{height:100%!important;object-fit:cover!important;object-position:50% 40%}
+
+  .ab-top .pic img{object-position:50% 72%!important}
+
+  .ab-top{grid-template-columns:300px 1fr!important;gap:12px 44px!important;align-items:start}
+  .ab-txt{max-width:720px}
+  .ab-born{font-size:13px!important;line-height:1!important;color:#25e30c!important;font-weight:500;letter-spacing:.02em;text-transform:uppercase;margin-bottom:10px}
+  .ab-txt .m-c{margin-bottom:22px}
+  .ab-st p{font-size:clamp(14px,1.15vw,16px)!important;line-height:1.4!important;max-width:56ch}
+  .ab-st p:first-child{font-size:clamp(19px,1.9vw,26px)!important;line-height:1.15!important;font-weight:500;letter-spacing:-.02em;max-width:34ch;margin-bottom:1em!important}
+  @media(max-width:760px){.ab-top{grid-template-columns:1fr!important}}
+
+  .ab2{border-top:1px solid #111;padding:16px 0 44px;margin-top:8px}
+  .ab2 h3{margin:0 0 22px;font-size:12px;letter-spacing:.04em;text-transform:uppercase;font-weight:500;display:flex;gap:12px;align-items:baseline}
+  .ab2 h3 i{font-style:normal;color:#25e30c;font-weight:500}
+  .ab2-edu{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 28px}
+  .ab2-edu em{display:block;font-style:normal;font-size:clamp(15px,1.4vw,19px);color:#25e30c;font-weight:500;margin-bottom:6px}
+  .ab2-edu b{display:block;font-size:clamp(16px,1.5vw,21px);font-weight:500;letter-spacing:-.015em;line-height:1.12}
+  .ab2-edu small{display:block;color:#777;font-size:12.5px;margin-top:5px;line-height:1.35}
+  .ab2-cos{margin:0;display:flex;flex-wrap:wrap;gap:0 .45em;text-transform:uppercase;font-weight:500;letter-spacing:-.035em;line-height:.95;font-size:clamp(30px,5vw,72px)}
+  .ab2-cos span:not(:last-child)::after{content:' /';color:#25e30c}
+  .ab2-places{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 28px}
+  .ab2-places b{display:block;font-size:clamp(18px,1.9vw,26px);text-transform:uppercase;letter-spacing:-.03em;font-weight:500;margin-bottom:8px;line-height:1}
+  .ab2-places p{margin:0;font-size:12.5px;line-height:1.5;color:#333}
+  .ab2.two{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+  .ab2.two>div{min-width:0}
+  .ab2-t{margin:0;font-size:13.5px;line-height:1.5;max-width:60ch}
+  .ab2 summary{cursor:pointer;font-size:13.5px;margin-bottom:10px}
+  .ab2-dl{display:flex;flex-wrap:wrap;gap:12px}
+  .ab2-dl a{border:1px solid #111;border-radius:99px;padding:12px 22px;font-size:14px;color:#111;text-decoration:none;transition:.15s}
+  .ab2-dl a:hover{background:#111;color:#fff}
+  .ab2-mail{margin:0;font-size:clamp(26px,5vw,72px);font-weight:500;letter-spacing:-.04em;line-height:.95;text-transform:uppercase;word-break:break-word}
+  .ab2-ig{margin:10px 0 0;font-size:clamp(16px,1.6vw,22px);color:#25e30c;font-weight:500}
+  @media(max-width:900px){.ab2-edu,.ab2-places{grid-template-columns:1fr 1fr}.ab2.two{grid-template-columns:1fr}}
+  @media(max-width:560px){.ab2-edu,.ab2-places{grid-template-columns:1fr}}
+
+  /* mix: etiqueta a l'esquerra + contingut a la dreta, números verds, lletra mesurada */
+  .ab2{display:grid;grid-template-columns:1fr 2fr;gap:12px 28px;padding:14px 0 38px;margin-top:0}
+  .ab2 h3{margin:0}
+  .ab2.two{display:block;padding:0;border-top:0}
+  .ab2.two>div{display:grid;grid-template-columns:1fr 2fr;gap:12px 28px;border-top:1px solid #111;padding:14px 0 38px}
+  .ab2-edu{grid-template-columns:1fr 1fr;gap:22px 28px}
+  .ab2-edu em{font-size:13px}
+  .ab2-edu b{font-size:clamp(15px,1.35vw,18px)}
+  .ab2-cos{display:block;font-size:clamp(18px,2vw,28px);text-transform:none;letter-spacing:-.02em;line-height:1.2}
+  .ab2-cos span{display:inline}
+  .ab2-cos span:not(:last-child)::after{content:' · ';color:#25e30c}
+  .ab2-places{grid-template-columns:1fr 1fr;gap:22px 28px}
+  .ab2-places b{font-size:13px;text-transform:none;letter-spacing:0;font-weight:700;margin-bottom:4px}
+  .ab2-mail{font-size:clamp(18px,2vw,28px);text-transform:none;letter-spacing:-.02em;line-height:1.15}
+  .ab2-ig{font-size:clamp(18px,2vw,28px);margin-top:2px}
+  .ab2-dl a{padding:9px 18px;font-size:13px}
+  @media(max-width:760px){.ab2,.ab2.two>div{grid-template-columns:1fr}.ab2-edu,.ab2-places{grid-template-columns:1fr}}
+
+  /* fons: núvols en trama de punts */
+  body{background:#fff url(img/fons.png) repeat 0 0!important;background-size:1200px 1200px!important}
+  header{background:rgba(255,255,255,.9)!important;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+  .ring,.stage{background:transparent!important}
+
+  body{background-attachment:fixed!important}
+
+  header{background:#d3ffcb!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+
+  header{background:#39ff14!important;padding:3px 28px!important}
+  .ring{height:calc(100vh - 36px)!important}
+
+  header{padding:4px 28px!important;line-height:1.2!important}
+  header nav a,header #logo,header .logo{line-height:1.2!important}
+  .lang button{padding:0 5px!important;line-height:1.2!important;font-size:12px!important}
+  .ring{height:calc(100vh - 28px)!important}
+
+  header{padding:3px 28px!important}
+  header nav a{padding:0!important}
+  .ring{height:calc(100vh - 23px)!important}
+
+  header{padding:2px 28px!important}
+  .ring{height:calc(100vh - 26px)!important}
+
+  /* ---- MÒBIL ---- */
+  .ring{height:calc(100vh - var(--hh,26px))!important}
+  @media(max-width:760px){
+    header{padding:6px 14px!important;gap:2px 12px!important}
+    header nav{gap:2px 14px!important;font-size:11px!important;order:3;width:100%}
+    header nav a,nav a{font-size:11px!important;letter-spacing:.01em}
+    .lang button{font-size:11px!important}
+    .ring.flat .rc a{font-size:12.5px!important;margin:3px 0}
+    .rhint{left:14px;bottom:12px;font-size:10px}.rcount{right:14px;bottom:12px;font-size:10px}
+    .dcap{max-width:42vw}
+  }
+
+  @media(max-width:760px){header{position:static!important}}
+
+  @media(max-width:760px){.pj-pair.one{grid-template-columns:1fr!important}}
+  .pj-desc a{color:#111;text-decoration:underline;text-decoration-color:#25e30c;text-decoration-thickness:2px;text-underline-offset:3px}
+  .pj-desc a:hover{background:#39ff14}
+
+  .ab2-sel{margin:-10px 0 12px;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:#666}
+  .ab2-ex{list-style:none;margin:0;padding:0}
+  .ab2-ex li{display:grid;grid-template-columns:62px 1fr;gap:2px 10px;padding:7px 0;border-top:1px solid rgba(0,0,0,.12);font-size:13.5px;line-height:1.35}
+  .ab2-ex li:first-child{border-top:0;padding-top:0}
+  .ab2-ex i{font-style:normal;color:#25e30c;font-weight:500}
+  .ab2-ex b{font-weight:500}
+  .ab2-ex span{grid-column:2;color:#666;font-size:12.5px}
+
+
+  .pj-pair.v4{grid-template-columns:1fr 1fr}
+
+  .pj-mos{display:grid;grid-template-columns:calc((100% - 30px)/3) 1fr;gap:12px;align-items:start}
+  .pj-mos .stk{display:grid;gap:12px}
+  @media(max-width:760px){.pj-mos{grid-template-columns:1fr}}
+
+  .pj-mos{align-items:stretch!important}
+  .pj-mos>figure{display:flex;flex-direction:column;height:100%;margin:0}
+  .pj-mos>figure>img,.pj-mos>figure>video{flex:1 1 0;min-height:0;width:100%;height:100%!important;object-fit:cover}
+  @media(max-width:760px){.pj-mos>figure>img,.pj-mos>figure>video{height:auto!important;flex:none;object-fit:initial}}
+
+  .pj-mos{align-items:start!important}
+  .pj-mos>figure{display:block;height:auto}
+  .pj-mos>figure>img,.pj-mos>figure>video{flex:none;height:auto!important;object-fit:initial}
+
+  /* títols una mica més petits */
+  h1{font-size:clamp(34px,5.1vw,76px)}
+  .sec-head h1{font-size:clamp(36px,6.2vw,94px)}
+  .pj-title h1{font-size:clamp(38px,6.8vw,104px)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="ink" x="-3%" y="-8%" width="106%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14 0 0 0 -3.3" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in" result="g"/><feTurbulence type="fractalNoise" baseFrequency=".06" numOctaves="2" seed="3" result="w"/><feDisplacementMap in="g" in2="w" scale="2.2"/></filter>
+<filter id="inkg" x="-3%" y="-10%" width="106%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="7" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14 0 0 0 -1.8" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter><filter id="inks" x="-3%" y="-10%" width="106%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="5" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14 0 0 0 -2.9" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+</defs></svg>
+
+<header>
+  <a class="logo" href="#/" id="logo">INICI</a>
+  <nav id="nav"></nav>
+  <div class="lang" id="lang"></div>
+</header>
+<main id="app"></main>
+<footer>
+  <div><b>Marta Lofi</b> · marta.lofi@gmail.com · @marta_lofi</div>
+  <div><a href="descarregues/CV_Marta_Lopez_Figueras_2026.pdf" target="_blank" rel="noopener">CV (PDF)</a> · <a href="descarregues/MartaLofi_Portfoli_Escenografia_2026.pdf" target="_blank" rel="noopener">Portfoli (PDF)</a></div>
+</footer>
+
+<script>
+/* ---------- IDIOMES (només navegació i titulars; el cos és de prova en català) ---------- */
+let LANG = 'ca';
+const T = {
+  ca:{home:'Inici',esc:'Escenografia i vestuari',vis:'Visuals / VJ',ins:'Instal·lacions i inflables',ura:'Urati Laboratori',tra:'Trajectòria',abo:'Marta Lofi',
+      hero:'Escenografia, vestuari i imatge en moviment',
+      sub:'Escenògrafa, figurinista, artista visual i VJ. Treballo entre la plàstica escènica i les arts visuals: peces escultòriques que es posen en moviment.',
+      featured:'Projectes destacats', all:'Tots', see:'Veure tots els projectes →'},
+  es:{home:'Inicio',esc:'Escenografía y vestuario',vis:'Visuals / VJ',ins:'Instalaciones e inflables',ura:'Urati Laboratori',tra:'Trayectoria',abo:'Marta Lofi',
+      hero:'Escenografía, vestuario e imagen en movimiento',
+      sub:'Escenógrafa, figurinista, artista visual y VJ. Trabajo entre la plástica escénica y las artes visuales: piezas escultóricas que se ponen en movimiento.',
+      featured:'Proyectos destacados', all:'Todos', see:'Ver todos los proyectos →'},
+  en:{home:'Home',esc:'Scenography & costume',vis:'Visuals / VJ',ins:'Installations & inflatables',ura:'Urati Laboratori',tra:'Timeline',abo:'Marta Lofi',
+      hero:'Scenography, costume and moving image',
+      sub:'Scenographer, costume designer, visual artist and VJ. My work sits between stage plastic arts and visual arts: sculptural pieces set in motion.',
+      featured:'Featured projects', all:'All', see:'See all projects →'}
+};
+
+/* ---------- DADES ---------- */
+// type: esc | vis | ins ; urati: true => també surt a l'arxiu Urati
+const P = [
+ // ESCENOGRAFIA I VESTUARI (dades reals del CV/portfoli)
+ {id:'cantar-de-gesta',t:'Cantar de Gesta',type:'esc',also:'ins',y:2026,who:'Mucha Muchacha',role:'Disseny i construcció d\'escenografia',where:'Condeduque, Madrid · Grec 2026 · Mercat de les Flors · Fira Mediterrània (Manresa)',feat:1},
+ {id:'riure-canibal',t:'Riure caníbal',type:'esc',y:2025,who:'Col·lectiu Las Huecas',role:'Escenografia',where:'Centro Dramático Nacional, Madrid · Teatre Lliure',feat:1},
+ {id:'conferencia-ocells',t:'La conferència dels ocells',type:'esc',y:2025,who:'Insectotròpics',role:'Disseny i construcció de vestuari',where:'Estrena a FiraTàrrega · Espectacle en gira',feat:1},
+ {id:'cuerpo-sin-talento',t:'Un cuerpo sin talento',type:'esc',y:2024,who:'Monte Isla',role:'Escenografia, utillatge i vestuari',where:'Grec 2024, Mercat de les Flors · La Mutant (València) · Festival TNT (Terrassa)',feat:1},
+ {id:'cavitat-f',t:'Cavitat F.',type:'esc',y:2026,who:'Alba Ramió i Güell',role:'Disseny de vestuari',where:'Estrena a Temporada Alta, Banyoles · Espectacle en gira'},
+ {id:'rodols',t:'Ròdols i Cigrons',type:'esc',y:2025,who:'Escarlata Circus',role:'Vestuari i direcció d\'art film 360°',where:'Estrena a FiraTàrrega · Espectacle en gira'},
+ {id:'batec-memoria',t:'El batec de la memòria',type:'esc',y:2025,who:'Insectotròpics',role:'Disseny i construcció dels vestuaris inflables',where:'Mercè Arts de Carrer, Barcelona'},
+ // INSTAL·LACIONS I INFLABLES
+ {id:'nucleo',t:'Núcleo',type:'ins',y:2024,who:'Exposició FREE',role:'Escultura inflable',where:'Konvent, Cal Rosal, exposició FREE (setembre 2024)',feat:1},
+ {id:'g',t:'G',type:'ins',y:2022,who:'amb Jofre Oliveres',role:'Escultura inflable',where:'Festival The Banket, Konvent, Cal Rosal (agost 2022)'},
+ {id:'playful',t:'Playful Invasion',type:'ins',y:2021,who:'amb Jofre Oliveres',role:'Escultura inflable a l\'espai públic',where:'Carrers, places i patis de Covilhã, Portugal (2021)'},
+ {id:'ouk-topos',t:'Ouk-Topos',type:'ins',y:2017,who:'Institut del Teatre',role:'Instal·lació lumínica',where:'Llum BCN · Ateneu Barcelonès, Palau Savassona (Barcelona)'},
+ // VISUALS / VJ  [INVENTAT: dades de VJ, festivals i vídeos]
+ {id:'forma-falsa',t:'Forma falsa',type:'vis',y:2020,yl:'Des de 2020',who:'Projecte propi',role:'Visuals analògics i treball de paisatge',where:'Club Aura, Casa Montjuïc (Barcelona) · Església de Cal Vidal (Berguedà) · Festival Magmàtica Poesia (Olot)',feat:1,video:1,
+  desc:'Visuals analògics a partir de la peixera i el treball del paisatge.'},
+ {id:'cortexxx',t:'Cortexxx',type:'vis',y:2023,who:'Projecte propi',role:'Visuals en directe, versió club',where:'MS Stubnitz (Hamburg) · Sameheads (Berlín) · Submarino (Reus) · La Deskomunal (Barcelona) · Antic Teatre · Museu del Ciment (Konvent Circ) · Sorotech',feat:1,video:1,
+  desc:'Treball al voltant del paisatge i de gravacions d\'arxiu que vaig fent. És una versió més club del material videogràfic.'},
+ // URATI (també surten a les seccions de dalt)
+ {id:'tardigrados',t:'Tardígrados',type:'esc',y:2019,who:'Urati Laboratori',role:'Escenografia',where:'Fabra i Coats i Mercat de les Flors, Festival Sâlmon (gener 2019) · Teatre l\'Artesà, El Prat (octubre 2019) · Konvent (juny 2020)',urati:1},
+ {id:'nhtma',t:'No hay tierra más allá',type:'ins',y:2021,who:'Urati Laboratori',role:'Realització plàstica i dibuix',where:'Sala Muncunill, Festival TNT, Terrassa (setembre 2021)',urati:1},
+ {id:'el-sol',t:'El sol s\'abaixarà hi haurà ordre',type:'ins',y:2022,who:'Urati Laboratori',role:'Realització i concepte plàstic',where:'El Born CCM, Festival Grec (juliol 2022) · Festival Inund\'art, Girona (maig 2024)',urati:1},
+ {id:'cridaran-1',t:'Cridaran les pedres — Carrer',type:'ins',y:2023,who:'Urati Laboratori',role:'Escenografia i disseny gràfic',where:'Sala Atrium, beca Despertalab de Nau Ivanow (maig 2023)',urati:1},
+ {id:'eterns-profetes',t:'Eterns profetes de la fatalitat',type:'ins',y:2023,who:'Urati Laboratori',role:'Escenografia i art visual',where:'Fundació Joan Brossa, programa En Residència (maig–juliol 2023)',urati:1},
+ {id:'relatos',t:'Relatos del cemento enfermo',type:'ins',y:2023,who:'Urati Laboratori',role:'Escenografia i art visual',where:'El Graner, Festival Boombeta (juliol 2023) · Castell de Montjuïc, Viu Montjuïc (octubre 2023) · Centre Cívic Casa del Rellotge (novembre 2023) · Biblioteca Francesc Candel (gener 2024)',urati:1},
+ {id:'cridaran-2',t:'Cridaran les pedres — Teatre',type:'ins',y:2025,who:'Urati Laboratori',role:'Escenografia i vídeo',where:'Fundació Joan Brossa, Barcelona (febrer 2025)',urati:1},
+ {id:'cridaran-3',t:'Cridaran les pedres — Instal·lació',type:'ins',y:2025,who:'Urati Laboratori',role:'Escenografia i vídeo',where:'L\'Animal a l\'esquena, Celrà · Festival Això al poble no li agradarà (maig 2025)',urati:1},
+];
+const DESC={"ouk-topos": "Utopia deriva de les paraules greges ouk i topos, 'no' i 'lloc': el lloc que no existeix. Ouk-topos ens parla d'un lloc, d'una ciutat inexistent que representa un món irreal i idealitzat, volàtil. Reflexiona sobre la ciutat on la llum artificial és un símbol d'humanitat, de civilització. La ciutat invisible invertida sorgeix de l'estany, contraposada a la ciutat suspesa.", "el-sol": "Es pot, literalment, somiar despert? Un vers de Joan Brossa donava títol a una proposta que pretenia aproximar-se al món dels somnis d'una manera artificial. La tècnica com a subversió de la mirada inconscient, on la realitat virtual es convertia en el motor per aprofundir en l'espai més ocult de la nostra consciència tot partint de les imatges hipnagògiques del poeta i de la seva amiga mèdium Josefa Tolrà. Els paisatges plàstics i sonors generats de forma artesanal, amb maquetes fetes de brossa reciclada, ens permetien treure el cap a un territori que sempre ens ha estat barrat, el del somni lúcid. La invitació al públic era d'estirar-se i, entre ruïnes i a la vista de tothom, adormir-se sense tancar els ulls.", "nhtma": "No hay tierra más allá va ser una instal·lació escènica feta de diorames pensats per al segle XXI. Construint la narrativa en estreta conversa amb menors migrants, vam voler captar la fugacitat del somni i dolor del cos que migra. En aquest exercici de recontextualització, cada diorama tenia la seva dramatúrgia, il·luminació i partitura, i esdevenien portes semiobertes a la barbàrie i l'acollida. Les veus, dipositades amb cura en objectes com sabates, llibres o joguines, emergien de dins demanant ser escoltades. L'antic lema del Regne d'Espanya, amb regust de promesa i de mentalitat colonial, és el marc de pensament que, lluny de desaparèixer, se segueix trobant a la base de grans tragèdies contemporànies. Els diorames com a ponts simbòlics entre dos mars i dues maneres d'ofegar-se.", "rodols": "El públic és convidat a una prospecció lúdica i desacomplexada dels fonaments de la imaginació i l'audàcia. Una peça de carrer envoltada per una projecció audiovisual de 360º. El circ plantejat com el joc amagat rere les aparences. Un viatge 'circnematogràfic' que desperta el desig de viure en un món més lliure i més emocionant.\n\n<a href=\"https://escarlata.com/rodols-i-cigrons/\" target=\"_blank\" rel=\"noopener\">escarlata.com ↗</a>", "cavitat-f": "Peça escènica immersiva que explora la mobilitat del dolor. Proposa un espai de mediació escènica que busca invocar-lo i habitar-lo en un lloc compartit amb el públic: un espai de ressonància on les cavitats —físiques, emocionals i simbòliques— poden emergir, ser escoltades i experimentades.\n\n<a href=\"https://www.albaramioguell.com/\" target=\"_blank\" rel=\"noopener\">albaramioguell.com ↗</a>", "cuerpo-sin-talento": "Parteix del mite d'Epimeteu i Prometeu: l'ésser humà, un cos sense defenses que rep el foc robat dels déus. Un cos precari que sosté a les mans una virtut aliena, l'eina amb què s'enfronta a l'hostilitat del món. Monte Isla es pregunta com posar el cos en escena.\n\n<a href=\"https://www.instagram.com/monte.isla/\" target=\"_blank\" rel=\"noopener\">@monte.isla ↗</a>", "conferencia-ocells": "Espectacle inspirat en l'obra homònima del poeta persa Farid al-Din Attar que, mitjançant projeccions i ombres, narra l'odissea d'un grup d'ocells que emprenen un viatge espiritual a la recerca de la divinitat Simurgh. Una metàfora d'autoconeixement que explora els límits, les pors i les contradiccions humanes.\n\n<a href=\"https://insectotropics.com/\" target=\"_blank\" rel=\"noopener\">insectotropics.com ↗</a>", "cantar-de-gesta": "Mucha Muchacha revisita la tradició de l'èpica per preguntar-se quines són les gestes del nostre temps. A través del cos, la paraula i la música, l'obra explora la necessitat de narrar-nos, imaginar futurs possibles i construir comunitat des del relat compartit.\n\n<a href=\"https://vimeo.com/muchamuchacha\" target=\"_blank\" rel=\"noopener\">Mucha Muchacha a Vimeo ↗</a>", "riure-canibal": "Peça on conflueixen comèdia, thriller de terror psicològic i sàtira política. L'acció se situa en un teatre convertit en una precària sala d'espera d'una convenció internacional de l'ultradreta, on els personatges, sotmesos a les seves pròpies escenificacions, són conduïts al ridícul, al deliri i, finalment, a la seva pròpia autodestrucció.\n\n<a href=\"https://lashuecas.com/\" target=\"_blank\" rel=\"noopener\">lashuecas.com ↗</a>", "tardigrados": "Tardígrads va ser una proposta escènica i instal·lativa que, a partir d'un treball de recerca centrat en el territori del Prat, buscava aprofundir en les arrels de l'origen, l'auge i el present del diàleg entre ciutat i naturalesa. A partir d'un diàleg pausat i atzarós amb les habitants grans del territori, vam edificar a partir dels seus testimonis un espai material de memòria. Les mateixes persones que van donar veu a la proposta van ser convidades a reunir-se al voltant d'una taula on, a través de diversos ginys (com la realitat virtual, l'espai sonor, la poètica dels objectes o les seves mateixes veus), confluïen múltiples llenguatges i punts de vista sobre el sentit de la ciutat i el record viu d'aquells que encara hi són.", "eterns-profetes": "Eterns profetes de la fatalitat va ser una instal·lació audiovisual que es preguntava: com es pot visualitzar la catàstrofe? En el món que habitem vam créixer amb la idea d'una catàstrofe imminent, on el futur només esguardava la possibilitat d'un camp en runes. Aquesta idea paralitzadora, políticament inserida, actua com una àncora de la imaginació i impedeix sovint que noves generacions puguin imaginar nous futurs possibles. Partint del treball amb adolescents, ens interessava sentir què poden dir sobre aquest fet un grup de persones nascudes ja al segle XXI. La proposta resultant era un calidoscopi de les seves posicions, recreades en un treball visual immersiu. En accedir a la peça, un cub intensament roig d'una blancor glacial al seu interior, ens enfrontàvem a la idea latent de la catàstrofe per esdevenir una força imaginativa de contenció.", "relatos": "La història dels territoris es constitueix de dos elements: els cossos que el transiten i els espais que els habiten. Això és el que observem quan aprofundim dins la memòria d'un territori com és La Marina, endinsant-nos en el passat, present i futur d'aquest territori, tot capturant els rastres deixats per les seves lluites socials i les empremtes dels seus moviments de resistència. Una instal·lació itinerant, dissenyada com un confessionari sense temple, que al llarg de diverses jornades va transitar per diferents espais del barri perifèric, tot capturant-ne memòries i rastres. Un artefacte que va recollir, a partir dels relats poètics dels seus habitants i dels paisatges sonors extrets de la memòria del barri, el testimoni d'un espai en constant tensió.", "cridaran-1": "Aprofundir en el laboratori viu en què es va convertir la ciutat moderna, en el seu relat efímer, la seva estètica de batalla o la seva emergència teatral, és una manera d'entendre el batec del territori i d'aquells que l'habiten. Aquesta proposta va iniciar un cicle que tenia per màxim objectiu perseguir la materialitat de la virtualitat. Fent ús dels telèfons mòbils i de la realitat augmentada, el carrer es va convertir en un espai de revolts emboscats en cerca i captura. I va ser el lloc on la pedra va assolir una projecció mítica, de meteorit encimbellat, on la sensorialitat abandonava el teatre per serpentejar lliure per la ciutat. Amb aquesta primera acció, les pantalles van començar a esquerdar-se per alliberar les ànimes minerals contingudes.", "cridaran-2": "És possible dialogar amb allò que habitualment no té veu? Aquesta conferència performativa ens presentava una entrevista singular: una presentadora conversava amb una convidada inesperada, una pantalla levitant al centre de l'escenari. A través d'aquest intercanvi, s'obrien interrogants sobre la performativitat del poder, la virtualitat i les connexions entre humans, tecnologia i natura. L'entrevista es desplegava enmig d'un humor patafísic on elements escènics, dramatúrgics i sonors transformaven la trobada en una experiència sensorial i qüestionada, que forçava el públic a prendre una posició. Observant el televisor penjat, un tòtem quotidià, ens preguntàvem: habitem el poder de forma conscient? O és tan sols una fantasmagoria, un producte dissenyat del qual participem de forma involuntària? I la pantalla, en la seva esquerda, fugia alliberada de donar-nos resposta.", "cridaran-3": "Cridaran les pedres va ser, en essència, una recerca sobre les formes performatives del poder, i analitzar-lo és una qüestió complexa, ja que es troba constituït de la matèria pròpia dels fantasmes. El poder és una noció abstracta, immaterial; però al mateix temps, profundament present, infiltrada entre cossos, mirades i paraules. Seguint la nostra recerca sobre la materialitat de la virtualitat, vam anar fins a la fi del món per entendre'n les entranyes. Una vegada esventrada la pantalla, la terra ens va tornar a acollir dintre seu. I entrant-hi, ens vam adonar que les violències virtuals que veiem a les pantalles surten de l'extractivisme sagnant de les cavernes. La instal·lació resultant va ser un espai flotant encerclat, on a través de la vibració i la imatge fluida, convidàvem a cantar les pedres.", "nucleo": "Peça creada per a l'exposició FREE a Konvent. Connectava la zona d'aftercare amb els lavabos, dos espais lligats als nostres cossos i als llocs de trobada.\n\nUna escultura inflable que ens porta cap a allò més orgànic: ens fa sentir la pròpia respiració i ens convida a formar part d'alguna cosa més gran que nosaltres. Una reflexió sobre les col·lectivitats com a embrions que creixen, habiten, transmuten, s'estenen i transiten entre espais i cossos.", "g": "El globus s'inflava amb la calor d'un forn on el col·lectiu libanès The Great Oven cuinava el menjar que després se servia al festival.\n\nAmb Jofre Oliveres vam dissenyar i construir la peça, pensada per ser alimentada pel forn, també construït per a l'ocasió.", "playful": "Aquesta acció de crear un tanc inflable i instal·lar-lo a l'espai públic parla de la perpetuació de la violència en l'educació i en la vida dels nens i nenes de la nostra societat.\n\nConjuntament amb Jofre Oliveres hem dissenyat aquesta peça, que recorda una joguina aparentment innocent, però que són les que ajuden a perpetuar els rols de gènere i la utilització de simbologies bèl·liques en l'educació.", "forma-falsa": "Forma falsa és un projecte de recerca artística sobre la relació entre paisatge, escenografia i percepció. Combina un arxiu videogràfic de paisatge amb la construcció de paisatges artificials en miniatura dins d'una peixera, i manipula la llum, l'aigua i la composició espacial per explorar la frontera entre realitat i ficció.\n\nEl projecte inclou també materials escultòrics, com unes fonts de ceràmica de les quals brolla aigua. Aquesta aigua en moviment es grava en directe i serveix per construir les imatges visuals analògiques, de manera que tota la peça esdevé una instal·lació analògica que construeix la imatge en directe. La peixera i les escultures van microfonades.", "cortexxx": "Cortexxx és una proposta que parteix de l'observació del paisatge: una investigació al voltant del territori per elaborar un arxiu de material videogràfic i plàstic. Sorgeix de la necessitat de documentar, habitar i reimaginar els paisatges que ens han sigut arrabassats, i de replantejar com volem relacionar-nos-hi.\n\nEl projecte va començar el 2023 amb residències a l'espai artístic La Provience, a l'Ille-sur-Têt (Catalunya Nord), i a l'espai de creació Suralita, a Mallorca, juntament amb l'artista sonora Valentina Risi / Coconauta.\n\nAquest projecte ha anat evolucionant i una de les seves vessants és la participació, amb visuals, a Konvent Klub: el projecte de clubbing itinerant del Konvent, a Cal Rosal (Berguedà). <a href=\"https://www.konventklub.com/\" target=\"_blank\" rel=\"noopener\">konventklub.com ↗</a>", "batec-memoria": "Una experiència poètica i visual itinerant, inspirada en Gaudí, que convida a redescobrir el batec de la ciutat a través de la llum, la música i la memòria compartida. Concebuda per a l'espai públic i oberta a tots els públics, desplega un viatge sensorial i oníric amb projeccions en gran format, elements naturals i orgànics, música i narració en directe.\n\nLes escenes, com un trencadís en transformació constant, evoquen una ciutat viva que respira al ritme de les seves històries, dels seus habitants i del seu passat compartit.\n\nHe dissenyat i construït els sis vestuaris inflables que acompanyen la carrossa.\n\n<a href=\"https://insectotropics.com/\" target=\"_blank\" rel=\"noopener\">insectotropics.com ↗</a>"};
+const CRED={"el-sol": "<b>Autoria i escenografia:</b> Urati Laboratori<br><b>Concepte i vídeo:</b> Albert Chamorro<br><b>Realització i concepte plàstic:</b> Marta Lofi<br><b>Espai sonor:</b> Sergio Camacho<br><b>Coproducció:</b> Fundació Joan Brossa i El Born CCM", "rodols": "<b>Idea i direcció:</b> Escarlata<br><b>Dramatúrgia:</b> Marc Villanueva i Escarlata<br><b>Intèrprets:</b> Bet Miralta Clusellas i Jordi Aspa Tricas<br><b>Vestuari i direcció d'art film 360º:</b> Marta Lofi<br><b>Escenografia i utillatge:</b> Xesca Salvà<br><b>Realització audiovisual:</b> Carme Gomila<br><b>Producció:</b> La Destil·leria i Escarlata", "cavitat-f": "<b>Autoria, direcció i interpretació:</b> Alba Ramió i Güell<br><b>Acompanyament dramatúrgic:</b> Andrea Pellejero<br><b>Acompanyament coreogràfic:</b> Maria Jurado<br><b>Espai sonor:</b> Pol Jubany Itxart<br><b>Llums:</b> Gabriela Bianchi<br><b>Disseny de vestuari:</b> Marta Lofi<br><b>Confecció:</b> Maria del Mar<br><b>Escenografia:</b> Llorenç Balaguer, Tapisseria Torres<br><b>Producció:</b> Mara Maso i Cia. Alba Ramió i Güell<br><b>Foto:</b> MW Fotografia", "cuerpo-sin-talento": "<b>Idea i creació:</b> Monte Isla<br><b>Escenografia, vestuari i espai escènic:</b> Marta Lofi<br><b>Direcció i dramatúrgia:</b> Andrea Pellejero i Adrià Girona<br><b>Construcció:</b> Miquel Grima i Marta Lofi<br><b>Intèrpret:</b> Andreu Martinez Costa<br><b>Llums:</b> Gabriela Bianchi<br><b>Producció executiva:</b> Rut Girona<br><b>Coproducció:</b> Grec 2024, El Canal, Festival TNT, Conde Duque", "conferencia-ocells": "<b>Direcció artística:</b> Insectotròpics<br><b>Direcció:</b> Laia Ribas<br><b>Intèrpret:</b> Marga Socias<br><b>Música:</b> Bru Ferri<br><b>Vídeo:</b> Jaime Jiménez<br><b>Vestuari:</b> Marta Lofi<br><b>Direcció executiva:</b> Maria Thorson<br>Amb el suport de ICEC, Konventpuntzero, Fabra i Coats, Convent de les Arts d'Alcover i FiraTàrrega", "cantar-de-gesta": "<b>Creació i direcció:</b> Mucha Muchacha<br><b>Disseny d'escenografia:</b> Marta Lofi<br><b>Construcció:</b> Marta Lofi i Cèl Legaz<br><b>Composició musical:</b> Rubén Alonso (Antropoloops)<br><b>Il·luminació:</b> Benito Jiménez<br><b>Estilisme:</b> Macarena Bielski<br><b>Espai sonor:</b> Pablo Contreras<br><b>Assessoria artística:</b> Celso Giménez<br><b>Fotografia:</b> Mario Zamora<br><b>Coproducció:</b> Teatre Principal de Palma", "riure-canibal": "<b>Creació:</b> Col·lectiu Las Huecas<br><b>Text i direcció:</b> Júlia Barbany, Núria Corominas i Andrea Pellejero<br><b>Escenografia:</b> Marta Lofi<br><b>Vestuari, atrezzo i efectes:</b> Oriol Corral<br><b>Il·luminació:</b> Ana Rovira<br><b>Espai sonor:</b> Adrià Girona<br><b>Construcció del diorama:</b> Miquel Grima<br><b>Producció:</b> CDN, Teatre Lliure, Monte Isla i Las Huecas", "tardigrados": "<b>Concepte:</b> Albert Chamorro<br><b>Llum i vídeo:</b> Cristina Viñas<br><b>Disseny sonor:</b> Sergio Camacho<br><b>Escenografia:</b> Marta Lofi<br><b>Suport dramatúrgic:</b> Albert Boronat<br><b>Col·laboració en la recerca:</b> Joan Ignasi Salcedo, Arxiu Municipal del Prat de Llobregat, família Puig, Museu de la Tècnica de Manresa, Centre Cívic Jardins de la Pau i Residència 11 de setembre", "nhtma": "<b>Concepte, text, llum i vídeo:</b> Albert Chamorro<br><b>Escenografia:</b> Marta Lofi<br><b>Espai sonor i disseny interactiu:</b> Sergio Camacho<br><b>Ajudantia de dramatúrgia:</b> Úrsula Tenorio<br><b>Acompanyament dramatúrgic:</b> Txalo Toloza i Stefan Kaegi<br><b>Col·laboració en la recerca:</b> Carmen de la Flor, Marc Selva, Youssef Salim, Ángeles Schjaer, Xavi Rodriguez, María Córcoles, Nadia Dahan, Roger Fe, Pilar Castañeda, Susana García, Sara Corado, Bakary Gassama, Mouloud Benazzouz i Mohamed El Khaddioui", "eterns-profetes": "<b>Concepte i vídeo:</b> Albert Chamorro<br><b>Escenografia:</b> Marta Lofi<br><b>Disseny sonor i tecnològic:</b> Sergio Camacho<br><b>Producció:</b> Roser Casamayor<br><b>Mediació:</b> Sílvia Galí<br><b>Amb la participació dels alumnes:</b> Alice Zaccone, Amalia Carlota Berger Casademont, Bárbara Gabriela Hernández Silva, Benjamín Alejandro Quiroga Chumbita, Bruno Moreno Bueno, Èlia Vila Sans, Marisa Gimeno López, Mery Laura Salinas Mena, Mònica Yáñez Morillo, Nerea Font Garcia, Regina Yáñez Ruíz, Salma del Carmen Expósito Campoy, Sendy Maryeni Hernández Guillen, Sol Ariel Calvo Velasquez, Tyra Guadalupe Flores Meza, Izan Calvo Tejada, Walter Amat Font i Yue Yin<br><b>Professores:</b> Eva Suárez, Sandra Iturri i Marta Arteaga", "relatos": "<b>Dramatúrgia:</b> Roser Casamayor<br><b>Concepte i llum:</b> Albert Chamorro<br><b>Disseny sonor i tecnològic:</b> Sergio Camacho<br><b>Disseny gràfic:</b> Marta Lofi", "cridaran-1": "<b>Concepte i llums:</b> Albert Chamorro<br><b>Escenografia i disseny gràfic:</b> Marta Lofi<br><b>Disseny sonor:</b> Sergio Camacho<br><b>Interpretació:</b> Esmeralda Colette<br><b>Producció:</b> Roser Casamayor", "cridaran-2": "<b>Text i interpretació:</b> Albert Chamorro<br><b>Escenografia i vídeo:</b> Marta Lofi<br><b>Direcció i disseny sonor:</b> Sergio Camacho<br><b>Acompanyament de dramatúrgia i interpretació:</b> Úrsula Tenorio<br><b>Producció:</b> Roser Casamayor", "cridaran-3": "<b>Concepte i interpretació:</b> Albert Chamorro<br><b>Escenografia i vídeo:</b> Marta Lofi<br><b>Disseny sonor:</b> Sergio Camacho<br><b>Acompanyament dramatúrgic:</b> Úrsula Tenorio", "nucleo": "<b>Disseny i construcció:</b> Marta Lofi<br><b>Material:</b> tela de polièster de 80 g/m² cosida i aire<br><b>Mides:</b> 6 × 4 m<br><b>Fotografies:</b> Lisandro Màrquez", "g": "<b>Disseny i construcció:</b> Marta Lofi i Jofre Oliveres<br><b>Confecció:</b> Marta Gosa i Marta Lofi<br><b>Forn:</b> The Great Oven<br><b>Fotografies:</b> Yamina Tarabai", "playful": "<b>Escultura inflable:</b> Marta Lofi i Jofre Oliveres<br><b>Mides:</b> 4 × 4 m<br><b>Fotografies:</b> Lucia Herrero", "cortexxx": "", "forma-falsa": "", "batec-memoria": "<b>Direcció artística:</b> Insectotròpics i Laia Ribas<br><b>Direcció executiva:</b> Maria Thorson<br><b>Creació:</b> Xanu<br><b>Cap de producció i ajudant de direcció artística:</b> Celia Waliño<br><b>Disseny vídeo:</b> André Cruz<br><b>Creació visual i lumínica:</b> Jan Barceló<br><b>Dibuix en directe i light painting:</b> Jaime Jimenez<br><b>Composició musical i música en directe:</b> Danio Catanuto<br><b>Música en directe:</b> Mireia Tejero, Marta Oro<br><b>Moviment escènic:</b> Andrea Paz<br><b>Actriu i textos:</b> Mar Nicolás<br><b>Vestuaris inflables:</b> Marta Lofi<br><b>Estilisme:</b> Mar Medinyà<br><b>Construcció estructures:</b> José Menchero<br><b>Disseny so:</b> Àlex Faure<br><b>Disseny llums:</b> Aleix Ramisa<br><b>Tècnic i programació de llums:</b> Martí Sánchez<br><b>Tècnic so i vídeo, suport direcció artística:</b> Arnau Jofre<br><b>Codificació creativa (AAASeed):</b> Mâa Berriet<br><b>Acròbates – suspensió capil·lar:</b> Amanda Wilson Requena, Blanca Canela Miralles<br><b>Acting:</b> Andrea Thorson, Paula Fernández Gou, Irene Quintana<br><b>Distribució:</b> Desirée Povedano<br><b>Comunicació:</b> Yolanda Jiménez", "ouk-topos": "<b>Autors:</b> Albert Ventura, Núria Vila, Marta López, Eva M. Enriquez, Macarena Palacios, Helena Lucas, Oriol Corral<br><b>Tutors:</b> Maria Domènech<br><b>Col·laboradors:</b> Escola Superior de Tècniques de les Arts de l'Espectacle (ESTAE)<br><b>Patrocinadors:</b> Associació d'Autors d'Il·luminació (AAI), FLUGE"};
+const SALA={"cantar-de-gesta": [{"t": "Programa de mà · Condeduque, Madrid (feb. 2026)", "pages": ["img/cantar-de-gesta/sala_1_1.jpg", "img/cantar-de-gesta/sala_1_2.jpg"]}, {"t": "Grec 2026 · Mercat de les Flors", "pages": ["img/cantar-de-gesta/sala_2_1.jpg", "img/cantar-de-gesta/sala_2_2.jpg"]}], "cavitat-f": [{"t": "Temporada Alta 2026 · programa de mà", "pages": ["img/cavitat-f/sala_1_1.jpg"]}], "riure-canibal": [{"t": "Programa de mà · CDN, Teatro Valle-Inclán (oct.–nov. 2025)", "pages": ["img/riure-canibal/sala_1_1.jpg", "img/riure-canibal/sala_1_2.jpg"]}, {"t": "Programa de mà · temporada 25–26", "pages": ["img/riure-canibal/sala_2_1.jpg", "img/riure-canibal/sala_2_2.jpg"]}], "ouk-topos": [{"t": "Llum BCN · programa de mà", "pages": ["img/ouk-topos/sala_1_1.jpg"]}]};
+const COVER={"video": "video/portada.mp4", "poster": "img/portada.jpg"};
+const coverHtml=()=>COVER.video?`<video class="hero-video" src="${COVER.video}" poster="${COVER.poster}" autoplay muted loop playsinline></video>`:`<div class="pic hero"><img src="${COVER.poster}" alt=""><span class="play">▶</span></div>`;
+const TYPE_LABEL={esc:'Escenografia i vestuari',vis:'Visuals / VJ',ins:'Instal·lació / inflable'};
+const GIGS=[ // [INVENTAT]
+ ['2025','Festival Nocturn','Barcelona','Directe audiovisual'],
+ ['2025','Coconauta live','Girona','Visuals en directe'],
+ ['2024','Festival de llum','Tarragona','Videomapping'],
+ ['2023','Sorotech','Barcelona','Cortexxx'],
+ ['2022','Antic Teatre','Barcelona','Cortexxx'],
+];
+const URATI_OTHER=[ // real (CV)
+ 'Taller «Imaginació amplificada» — CCCB (2023–24)',
+ 'Culturnautes 2023: taller «IA: Imaginació ampliada» — CCCB',
+ 'EN RESiDÈNCiA (14a ed.) — Institut Escola Eixample (2022–23)',
+];
+
+const IMG={"cantar-de-gesta": ["img/cantar-de-gesta/1.jpg", "img/cantar-de-gesta/2.jpg", "img/cantar-de-gesta/3.jpg", "img/cantar-de-gesta/4.jpg", "img/cantar-de-gesta/5.jpg", "img/cantar-de-gesta/6.jpg", "img/cantar-de-gesta/7.jpg", "img/cantar-de-gesta/9.jpg", "img/cantar-de-gesta/10.jpg", "img/cantar-de-gesta/11.jpg", "img/cantar-de-gesta/12.jpg", "img/cantar-de-gesta/13.jpg", "img/cantar-de-gesta/14.jpg", "img/cantar-de-gesta/15.jpg", "img/cantar-de-gesta/16.jpg", "img/cantar-de-gesta/17.jpg", "img/cantar-de-gesta/18.jpg", "img/cantar-de-gesta/19.jpg"], "riure-canibal": ["img/riure-canibal/1.jpg", "img/riure-canibal/2.jpg", "img/riure-canibal/3.jpg", "img/riure-canibal/5.jpg", "img/riure-canibal/6.jpg", "img/riure-canibal/7.jpg", "img/riure-canibal/8.jpg", "img/riure-canibal/9.jpg", "img/riure-canibal/10.jpg", "img/riure-canibal/11.jpg", "img/riure-canibal/12.jpg"], "conferencia-ocells": ["img/conferencia-ocells/1.jpg", "img/conferencia-ocells/2.jpg", "img/conferencia-ocells/3.jpg", "img/conferencia-ocells/4.jpg", "img/conferencia-ocells/5.jpg", "img/conferencia-ocells/6.jpg", "img/conferencia-ocells/7.jpg", "img/conferencia-ocells/8.jpg", "img/conferencia-ocells/9.jpg", "img/conferencia-ocells/10.jpg", "img/conferencia-ocells/11.jpg", "img/conferencia-ocells/12.jpg", "img/conferencia-ocells/13.jpg"], "cuerpo-sin-talento": ["img/cuerpo-sin-talento/1.jpg", "img/cuerpo-sin-talento/2.jpg", "img/cuerpo-sin-talento/3.jpg", "img/cuerpo-sin-talento/4.jpg", "img/cuerpo-sin-talento/5.jpg", "img/cuerpo-sin-talento/6.jpg", "img/cuerpo-sin-talento/7.jpg", "img/cuerpo-sin-talento/8.jpg", "img/cuerpo-sin-talento/9.jpg", "img/cuerpo-sin-talento/10.jpg", "img/cuerpo-sin-talento/11.jpg", "img/cuerpo-sin-talento/12.jpg", "img/cuerpo-sin-talento/13.jpg", "img/cuerpo-sin-talento/14.jpg", "img/cuerpo-sin-talento/15.jpg"], "rodols": ["img/rodols/1.jpg", "img/rodols/2.jpg", "img/rodols/3.jpg", "img/rodols/4.jpg", "img/rodols/5.jpg", "img/rodols/6.jpg"], "cavitat-f": ["img/cavitat-f/1.jpg"], "batec-memoria": ["img/batec-memoria/1.jpg", "img/batec-memoria/2.jpg", "img/batec-memoria/3.jpg", "img/batec-memoria/4.jpg", "img/batec-memoria/5.jpg", "img/batec-memoria/6.jpg", "img/batec-memoria/7.jpg", "img/batec-memoria/8.jpg", "img/batec-memoria/9.jpg", "img/batec-memoria/10.jpg", "img/batec-memoria/11.jpg", "img/batec-memoria/12.jpg"], "nucleo": ["img/nucleo/1.jpg", "img/nucleo/2.jpg", "img/nucleo/3.jpg", "img/nucleo/4.jpg", "img/nucleo/5.jpg", "img/nucleo/6.jpg", "img/nucleo/7.jpg"], "g": ["img/g/1.jpg", "img/g/2.jpg", "img/g/4.jpg", "img/g/6.jpg", "img/g/7.jpg", "img/g/8.jpg", "img/g/9.jpg", "img/g/10.jpg", "img/g/11.jpg", "img/g/12.jpg", "img/g/13.jpg", "img/g/14.jpg"], "playful": ["img/playful/1.jpg", "img/playful/2.jpg", "img/playful/3.jpg", "img/playful/4.jpg", "img/playful/5.jpg", "img/playful/6.jpg", "img/playful/7.jpg", "img/playful/8.jpg", "img/playful/9.jpg"], "ouk-topos": ["img/ouk-topos/1.jpg", "img/ouk-topos/2.jpg", "img/ouk-topos/3.jpg", "img/ouk-topos/4.jpg", "img/ouk-topos/5.jpg"], "forma-falsa": ["img/forma-falsa/1.jpg", "video/forma-falsa-1.mp4|img/forma-falsa/pv1.jpg", "video/forma-falsa-2.mp4|img/forma-falsa/pv2.jpg", "video/forma-falsa-3.mp4|img/forma-falsa/pv3.jpg", "video/forma-falsa-4.mp4|img/forma-falsa/pv4.jpg", "video/forma-falsa-fr-2.mp4|img/forma-falsa/p-fr-2.jpg", "video/forma-falsa-fr-8.mp4|img/forma-falsa/p-fr-8.jpg", "video/forma-falsa-fr-10.mp4|img/forma-falsa/p-fr-10.jpg", "video/forma-falsa-fr-12.mp4|img/forma-falsa/p-fr-12.jpg", "video/forma-falsa-fr-14.mp4|img/forma-falsa/p-fr-14.jpg", "video/forma-falsa-fr-15.mp4|img/forma-falsa/p-fr-15.jpg", "video/forma-falsa-fr-18.mp4|img/forma-falsa/p-fr-18.jpg", "video/forma-falsa-fr-31.mp4|img/forma-falsa/p-fr-31.jpg", "video/forma-falsa-fr-n16.mp4|img/forma-falsa/p-fr-n16.jpg", "video/forma-falsa-im-0850.mp4|img/forma-falsa/p-im-0850.jpg", "video/forma-falsa-im-0894.mp4|img/forma-falsa/p-im-0894.jpg", "video/forma-falsa-im-0903.mp4|img/forma-falsa/p-im-0903.jpg", "video/forma-falsa-im-0906.mp4|img/forma-falsa/p-im-0906.jpg", "video/forma-falsa-ip-6088.mp4|img/forma-falsa/p-ip-6088.jpg", "video/forma-falsa-ip-6091.mp4|img/forma-falsa/p-ip-6091.jpg", "img/forma-falsa/r1.jpg", "img/forma-falsa/r2.jpg", "img/forma-falsa/r4.jpg", "img/forma-falsa/2.jpg", "img/forma-falsa/3.jpg", "img/forma-falsa/4.jpg", "img/forma-falsa/5.jpg", "img/forma-falsa/8.jpg", "img/forma-falsa/9.jpg", "img/forma-falsa/10.jpg", "img/forma-falsa/11.jpg", "img/forma-falsa/12.jpg"], "tardigrados": ["img/tardigrados/1.jpg", "img/tardigrados/2.jpg", "img/tardigrados/3.jpg", "img/tardigrados/4.jpg", "img/tardigrados/5.jpg", "img/tardigrados/6.jpg", "img/tardigrados/7.jpg", "img/tardigrados/8.jpg", "img/tardigrados/9.jpg", "img/tardigrados/10.jpg", "img/tardigrados/11.jpg"], "nhtma": ["img/nhtma/1.jpg", "img/nhtma/2.jpg", "img/nhtma/3.jpg", "img/nhtma/4.jpg", "img/nhtma/5.jpg", "img/nhtma/6.jpg", "img/nhtma/7.jpg", "img/nhtma/8.jpg", "img/nhtma/9.jpg"], "el-sol": ["img/el-sol/1.jpg", "img/el-sol/2.jpg", "img/el-sol/3.jpg", "img/el-sol/4.jpg", "img/el-sol/5.jpg", "img/el-sol/6.jpg", "img/el-sol/7.jpg", "img/el-sol/8.jpg", "img/el-sol/9.jpg", "img/el-sol/10.jpg", "img/el-sol/11.jpg", "img/el-sol/12.jpg"], "eterns-profetes": ["img/eterns-profetes/1.jpg", "img/eterns-profetes/2.jpg", "img/eterns-profetes/3.jpg", "img/eterns-profetes/5.jpg", "img/eterns-profetes/6.jpg", "img/eterns-profetes/7.jpg"], "relatos": ["img/relatos/1.jpg", "img/relatos/2.jpg", "img/relatos/3.jpg", "img/relatos/4.jpg", "img/relatos/5.jpg", "img/relatos/6.jpg"], "cridaran-1": ["img/cridaran-1/1.jpg", "img/cridaran-1/2.jpg", "img/cridaran-1/3.jpg", "img/cridaran-1/4.jpg", "img/cridaran-1/5.jpg", "img/cridaran-1/6.jpg", "img/cridaran-1/7.jpg", "img/cridaran-1/8.jpg", "img/cridaran-1/9.jpg", "img/cridaran-1/10.jpg"], "cridaran-2": ["img/cridaran-2/1.jpg", "img/cridaran-2/2.jpg", "img/cridaran-2/3.jpg", "img/cridaran-2/4.jpg", "img/cridaran-2/5.jpg", "img/cridaran-2/6.jpg"], "cridaran-3": ["img/cridaran-3/1.jpg", "img/cridaran-3/2.jpg", "img/cridaran-3/3.jpg", "img/cridaran-3/4.jpg", "img/cridaran-3/5.jpg", "img/cridaran-3/6.jpg", "img/cridaran-3/7.jpg", "img/cridaran-3/8.jpg", "img/cridaran-3/9.jpg", "img/cridaran-3/10.jpg", "img/cridaran-3/11.jpg", "img/cridaran-3/12.jpg"], "retrat": ["img/retrat/1.jpg"], "urati-portada": ["img/urati-portada/1.jpg"], "cortexxx": ["img/cortexxx/1.jpg", "video/cortexxx-6.mp4|img/cortexxx/v6.jpg", "video/cortexxx-7.mp4|img/cortexxx/v7.jpg", "video/cortexxx-1.mp4|img/cortexxx/v1.jpg", "video/cortexxx-sameheads_261.mp4|img/cortexxx/p-sameheads_261.jpg", "video/cortexxx-sameheads_262.mp4|img/cortexxx/p-sameheads_262.jpg", "video/cortexxx-sameheads_266.mp4|img/cortexxx/p-sameheads_266.jpg", "video/cortexxx-sameheads_267.mp4|img/cortexxx/p-sameheads_267.jpg", "video/cortexxx-sameheads_268.mp4|img/cortexxx/p-sameheads_268.jpg", "video/cortexxx-sameheads_2610.mp4|img/cortexxx/p-sameheads_2610.jpg", "video/cortexxx-sameheads_2616.mp4|img/cortexxx/p-sameheads_2616.jpg", "video/cortexxx-sameheads_2617.mp4|img/cortexxx/p-sameheads_2617.jpg", "video/cortexxx-sameheads_2618.mp4|img/cortexxx/p-sameheads_2618.jpg", "video/cortexxx-b-v-d1.mp4|img/cortexxx/p-b-v-d1.jpg", "video/cortexxx-b-v-d5.mp4|img/cortexxx/p-b-v-d5.jpg", "video/cortexxx-coconauta.mp4|img/cortexxx/p-coconauta.jpg", "video/cortexxx-nz-011.mp4|img/cortexxx/p-nz-011.jpg", "video/cortexxx-nz-011-b.mp4|img/cortexxx/p-nz-011-b.jpg", "video/cortexxx-nz-012.mp4|img/cortexxx/p-nz-012.jpg", "video/cortexxx-nz-013.mp4|img/cortexxx/p-nz-013.jpg", "video/cortexxx-nz-013-b.mp4|img/cortexxx/p-nz-013-b.jpg", "video/cortexxx-k-klub.mp4|img/cortexxx/p-k-klub.jpg", "video/cortexxx-refugi-sonor.mp4|img/cortexxx/p-refugi-sonor.jpg", "video/cortexxx-coconauta-12.mp4|img/cortexxx/p-coconauta-12.jpg", "video/cortexxx-coconauta-13.mp4|img/cortexxx/p-coconauta-13.jpg", "video/cortexxx-nz-015.mp4|img/cortexxx/p-nz-015.jpg", "video/cortexxx-refugi-sonor-6.mp4|img/cortexxx/p-refugi-sonor-6.jpg", "video/cortexxx-refugi-sonor-7.mp4|img/cortexxx/p-refugi-sonor-7.jpg", "video/cortexxx-coconauta-3.mp4|img/cortexxx/p-coconauta-3.jpg", "video/cortexxx-refugi-sonor-8.mp4|img/cortexxx/p-refugi-sonor-8.jpg"]};
+const pic=(src,cls='')=>`<div class="pic ${cls}"><img src="${src}" loading="lazy" alt=""></div>`;
+/* ---------- COMPONENTS ---------- */
+const ph=(label,cls='')=>`<div class="ph ${cls}">${label}</div>`;
+const card=p=>`<a class="card" href="#/p/${p.id}">${IMG[p.id]?pic(IMG[p.id][0]):ph(p.video?'[vídeo] '+p.t:'[imatge] '+p.t,p.video?'video':'')}
+  <div class="t">${p.t}</div><div class="m">${p.who} · ${p.y}</div>
+  <div class="m">${p.urati?'<span class="tag u">Urati Laboratori</span>':`<span class="tag">${TYPE_LABEL[p.type]}</span>`}</div></a>`;
+
+function nav(route){
+  const t=T[LANG];
+  const items=[['/escenografia',t.esc],['/visuals',t.vis],['/instalacions',t.ins],['/urati',t.ura],['/sobre',t.abo]];
+  document.getElementById('nav').innerHTML=items.map(([h,l])=>`<a href="#${h}" class="${route===h?'on':''}">${l}</a>`).join('');
+  document.getElementById('logo').textContent=t.home;
+  {const hd=document.querySelector('header');if(hd)document.documentElement.style.setProperty('--hh',hd.offsetHeight+'px');}
+  const ft=document.querySelector('footer div:nth-child(2)');if(ft)ft.innerHTML='<a href="descarregues/CV_Marta_Lopez_Figueras_2026.pdf" target="_blank" rel="noopener">CV (PDF)</a> · <a href="descarregues/MartaLofi_Portfoli_Escenografia_2026.pdf" target="_blank" rel="noopener">'+({ca:'Portfoli (PDF)',es:'Porfolio (PDF)',en:'Portfolio (PDF)'})[LANG]+'</a>';
+  document.getElementById('lang').innerHTML=['ca','es','en'].map(l=>`<button class="${l===LANG?'on':''}" onclick="LANG='${l}';render()">${l.toUpperCase()}</button>`).join(' ');
+}
+
+/* ---------- PÀGINES ---------- */
+function hl(c){document.querySelectorAll('.casc .cf').forEach(f=>f.classList.toggle('dim',!!c&&f.dataset.cat!==c))}
+let HM='flat',ROT=Math.PI/2,RAF=0,RP=false,RHL=null;
+const catOf=p=>p.urati?'urati':p.type;
+function ringPlace(){
+  const st=document.querySelector('.ring'); if(!st) return false;
+  const W=st.clientWidth,H=st.clientHeight,els=st.querySelectorAll('.ri'),n=els.length;
+  const small=W<600;
+  const rx=Math.min(W*.40,H*.62), ry=Math.min(W*.26,H*.28), base=small?Math.max(46,W*.15):Math.max(70,Math.min(W,H)*(HM==='flat'?.16:.18)), cx=W/2, cy=H*(HM==='flat'?.47:.44);
+  const flat=HM==='flat', rr=small?Math.min(W*.40,H*.42):Math.min(W*.34,H*.37);
+  let best=0,bd=-1;
+  els.forEach((el,i)=>{
+    const a=ROT+i/n*2*Math.PI, d=flat?(Math.sin(a)+1)/2:(Math.sin(a)+1)/2, sc=flat?1:.4+.85*d;
+    const x=cx+(flat?rr:rx)*Math.cos(a)-base/2, y=cy+(flat?rr:ry)*Math.sin(a)-base/2;
+    el.style.width=el.style.height=base+'px';
+    el.style.transform=`translate(${x}px,${y}px) scale(${sc})`;
+    el.style.zIndex=Math.round(d*100);
+    el.style.filter=flat?'none':`grayscale(${((1-d)*.9).toFixed(2)})`;
+    const dim=RHL&&el.dataset.cat!==RHL;
+    el.style.opacity=dim?.12:flat?1:(.55+.45*d).toFixed(2);
+    if(d>bd){bd=d;best=i}
+  });
+  const c=document.getElementById('rcount'); if(c)c.textContent=String(best+1).padStart(2,'0')+' — '+String(n).padStart(2,'0');
+  return true;
+}
+function ringLoop(){cancelAnimationFrame(RAF);const f=()=>{if(!ringPlace()){RAF=0;return}if(!RP||HM==='flat')ROT+=.0011;capPos();RAF=requestAnimationFrame(f)};RAF=requestAnimationFrame(f);}
+function ringWheel(e){e.preventDefault();ROT-=e.deltaY/420;}
+let CAP=null;
+function ringCap(t,el,y){const c=document.getElementById('dcap');if(!c)return;c.textContent=t||'';c.style.cssText='';CAP=null;
+  if(HM==='flat'&&el&&t){if(y){const s=document.createElement('span');s.textContent=y;s.style.cssText='display:block;font-size:12px;margin-top:3px';c.appendChild(s);}CAP=el;capPos();}}
+function capPos(){const c=document.getElementById('dcap');if(!c||!CAP)return;
+  const R=c.parentElement.getBoundingClientRect(),r=CAP.getBoundingClientRect(),left=(r.left+r.width/2)<(R.left+R.width/2);
+  const avail=Math.max(90,left?r.left-R.left-18:R.right-r.right-18);
+  c.style.cssText='bottom:auto;color:#25e30c;font-size:15px;line-height:1.1;text-shadow:0 0 14px #25e30c;top:'+(r.top+r.height/2-R.top)+'px;';
+  if(c.scrollWidth>avail){c.style.whiteSpace='normal';c.style.width=avail+'px';}
+  c.style.textAlign=left?'right':'left';
+  if(left){c.style.left=(r.left-R.left-14)+'px';c.style.transform='translate(-100%,-50%)';}
+  else{c.style.left=(r.right-R.left+14)+'px';c.style.transform='translate(0,-50%)';}}
+function home(){return homeRing();}
+function homeRing(){
+  const t=T[LANG], order=['esc','ins','vis','urati'];
+  const items=P.filter(p=>IMG[p.id]&&IMG[p.id].length).sort((a,b)=>order.indexOf(catOf(a))-order.indexOf(catOf(b))||b.y-a.y);
+  const href={esc:'#/escenografia',ins:'#/instalacions',vis:'#/visuals',urati:'#/urati'}, name={esc:t.esc,ins:t.ins,vis:t.vis,urati:t.ura};
+  setTimeout(()=>{ringPlace();ringLoop();},0);
+  return `<div class="ring ${HM}" onwheel="ringWheel(event)">
+   ${items.map(p=>`<a class="ri" data-cat="${catOf(p)}" href="#/p/${p.id}" onmouseenter="RP=true;ringCap('${p.t.replace(/'/g,"\\'")}',this,'${p.y||''}')" onmouseleave="RP=false;ringCap()"><img src="${IMG[p.id][0]}" alt=""></a>`).join('')}
+   <div class="rc">${['esc','ins','vis','urati'].map(c=>`<a href="${href[c]}" onmouseenter="RHL='${c}'" onmouseleave="RHL=null">${({esc:t.esc,ins:{ca:'Instal·lacions',es:'Instalaciones',en:'Installations'}[LANG],vis:'Visuals',urati:t.ura})[c]}</a>`).join('')}</div>
+   <div class="dcap" id="dcap"></div></div>`;
+}
+const bigCard=(p,i)=>`<a href="#/p/${p.id}">${IMG[p.id]?`<img src="${IMG[p.id][0]}" loading="lazy" alt="">`:ph(p.video?'[vídeo] '+p.t:'[imatge] '+p.t,p.video?'video':'')}<div class="cap"><span>(${String(i+1).padStart(2,'0')})</span><b>${p.t}</b><span>${p.who?p.who+' · ':''}<i class="yr">${p.yl||p.y}</i></span></div></a>`;
+
+const WORLDS={
+ esc:{n:'01',href:'#/escenografia',t:'Escenografia i vestuari',
+  lead:"Espais i cossos vestits per a l'escena: peces escultòriques que els intèrprets habiten i posen en moviment.",
+  p:"Dissenyo i construeixo escenografia i vestuari per a companyies de teatre visual, dansa, circ i carrer. Parteixo del collage, de la matèria i del cos per arribar a objectes escènics, i acompanyo el procés de creació des del primer esbós fins al taller. He treballat amb Insectotròpics, Monte Isla, Mucha Muchacha, Col·lectiu Las Huecas, Escarlata Circus i Alba Ramió i Güell, en festivals i teatres com FiraTàrrega, el Grec, el Centro Dramático Nacional o Temporada Alta."},
+ ins:{n:'02',href:'#/instalacions',t:'Instal·lacions i inflables',
+  lead:"Escultura inflable i instal·lacions de gran format, per a l'espai públic i per a sales d'exposició.",
+  p:"Treballo amb polièster cosit i aire a escala del cos i de la col·lectivitat: Núcleo, una peça orgànica que connectava dos espais de trobada; G, un globus alimentat per la calor d'un forn; Playful Invasion, una peça a l'espai públic que parla de la violència normalitzada. És un món a banda de l'escenografia: aquí l'objecte és l'obra."},
+ vis:{n:'03',href:'#/visuals',t:'Visuals / VJ',
+  lead:"Imatge en moviment treballada en directe: el vídeo com a matèria plàstica que es manipula al moment.",
+  p:"Treballo amb visuals analògics en directe i imatges en moviment, a partir del paisatge i de l'arxiu. Són peces pensades per a concerts, performances i sales: la imatge es construeix i es transforma en temps real, en diàleg amb el so i l'espai."},
+ urati:{n:'04',href:'#/urati',t:'Urati Laboratori',
+  lead:"Un laboratori d'investigació a mig camí de les arts teatrals i visuals (2019–2025).",
+  p:"Urati Laboratori va ser un projecte col·lectiu centrat en la creació d'instal·lacions escèniques de recerca llarga, amb conceptes comuns com la virtualitat, l'hàbitat, la sensorialitat i la materialitat. El meu paper va ser la part visual i la realització plàstica de les peces. És un projecte finalitzat, i aquí queda recollit tot el recorregut."}
+};
+function worldStats(k){
+  const it=P.filter(p=>k==='urati'?p.urati:(!p.urati&&p.type===k));
+  if(!it.length) return {n:0,y:''};
+  const ys=it.map(p=>p.y).filter(Number.isFinite); if(!ys.length) return {n:it.length,y:''};
+  const a=Math.min(...ys),b=Math.max(...ys);
+  return {n:it.length,y:a===b?a:a+'–'+b};
+}
+function worldBlock(k){
+  const w=WORLDS[k],s=worldStats(k);
+  return `<div class="pj-top world"><div class="w-stats"></div><div class="w-lead">${tw(k,'lead')}</div><div class="w-p">${tw(k,'p')}</div></div>`;
+}
+function mons(items){
+  return `<section class="mons" id="mons"><h2 class="mons-h">Quatre mons</h2>${['esc','ins','vis','urati'].map(k=>{
+    const w=WORLDS[k],s=worldStats(k),p=items.find(x=>catOf(x)===k);
+    return `<a class="mon" href="${w.href}"><div class="mon-t"><span>(${w.n})</span><h3>${w.t}</h3></div><div class="mon-x"><p class="mon-l">${w.lead}</p><p>${w.p}</p>${k==='urati'?'<div class="mon-s">2019–2025</div>':''}<div class="mon-go">Veure projectes →</div></div><div class="mon-i">${p?`<img src="${IMG[p.id][0]}" alt="" loading="lazy">`:''}</div></a>`}).join('')}</section>`;
+}
+const secHead=(title,intro,extra='')=>`<div class="pj-top sec-head"><div class="pj-title"><span class="arr">→</span><h1>${title}</h1></div><div></div><div class="pj-desc"><p>${intro}</p>${extra}</div></div>`;
+function list(type,title,intro,extra=''){
+  const ORD_ESC=['cantar-de-gesta','riure-canibal','cuerpo-sin-talento','conferencia-ocells','batec-memoria','cavitat-f','rodols'];
+  let items=P.filter(p=>(p.type===type||p.also===type)&&!p.urati).sort((a,b)=>b.y-a.y);
+  if(type==='esc') items.sort((a,b)=>{const i=ORD_ESC.indexOf(a.id),j=ORD_ESC.indexOf(b.id);return (i<0?99:i)-(j<0?99:j);});
+  return `${secHead(title,'')}${worldBlock(type)}${extra}<div class="big">${items.map(bigCard).join('')}</div>`;
+}
+
+function allProjects(){
+  let cur=window.__f||'all';
+  const items=P.filter(p=>cur==='all'||(cur==='urati'?p.urati:(p.type===cur&&!p.urati))).sort((a,b)=>b.y-a.y);
+  const fl=[['all',T[LANG].all],['esc','Escenografia i vestuari'],['vis','Visuals / VJ'],['ins','Instal·lacions i inflables'],['urati','Urati']];
+  return `<h1>Tots els projectes</h1><div class="note">Una sola quadrícula amb filtres: es veu que tot és el mateix treball.</div>
+  <div class="filters">${fl.map(([k,l])=>`<button class="${k===cur?'on':''}" onclick="window.__f='${k}';render()">${l}</button>`).join('')}</div>
+  <div class="big">${items.map(bigCard).join('')}</div>`;
+}
+
+function visuals(){
+  const items=P.filter(p=>p.type==='vis');
+  return `${secHead('Visuals / VJ','')}
+  ${worldBlock('vis')}<div class="big">${items.map((p,i)=>`${bigCard(p,i)}`).join('')}</div>
+  <div class="pj-top world" style="margin-top:36px"><div></div><div></div><div class="w-p"><a class="mon-go" href="#/sobre" style="color:#111;text-decoration:none">Contacte per a directes →</a></div></div>`;
+}
+
+function urati(){
+  const items=P.filter(p=>p.urati).sort((a,b)=>a.y-b.y);
+  const team=[['Albert Chamorro','Concepte, text, llum i vídeo'],['Sergio Camacho','So i tecnologia'],['Marta Lofi','Escenografia i art visual']];
+  return `${secHead('Urati Laboratori','')}
+  <div class="ur-head">
+   <div class="ur-l"><div class="ur-years"><b>2019–2025</b><span>projecte finalitzat</span></div><div class="ur-ph">${IMG['urati-portada']?pic(IMG['urati-portada'][0]):ph('[imatge de Urati]')}</div></div>
+   <div class="w-lead">Un laboratori de recerca a mig camí de les arts teatrals i visuals, inspirat en els uratis: criatures de les mascarades populars, «escenografies del salvatge».</div>
+   <div class="ur-r"><div class="w-p">Un laboratori d'investigació enfocat en la creació des de l'àmbit escenogràfic, amb processos de creació llargs on l'objectiu no és presentar propostes tancades sinó investigar a partir de conceptes comuns: virtualitat, hàbitat, sensorialitat i materialitat.<br><br>El meu paper va ser la part visual i la realització plàstica de les instal·lacions. Projecte començat i finalitzat: aquí hi ha tot el recorregut, en ordre cronològic.</div>
+    <div class="ur-names"><p class="ur-som">Urati Laboratori som:</p>${team.map(([a,b])=>`<div><b>${a}</b><small>${b}</small></div>`).join('')}<a href="https://www.uratilaboratori.com/" target="_blank" rel="noopener">uratilaboratori.com ↗</a></div></div>
+  </div>
+  <h2 style="margin-top:36px">Projectes</h2><div class="big">${items.map(bigCard).join('')}</div>
+  <div class="ab-sec" style="margin-top:56px"><div class="lbl">Docència i mediació</div><div class="ab-body"><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.5">${URATI_OTHER.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`;
+}
+
+function timeline(){
+  const E=[
+   ['2009–13','Belles Arts (escultura), Universitat de Barcelona','Del collage i la pintura a l\'escultura.'],
+   ['2015','Compra\'m — vestuari','Primera peça per a Insectotròpics, inauguració de FiraTàrrega.'],
+   ['2015–25','Insectotròpics','Vestuari, escenografia, manipulació i visuals: La conferència dels ocells, El batec de la memòria…'],
+   ['2017–19','Polymer Experience, Burning Man, Caputxeta Galàctica','Gires internacionals: Sziget, Frankfurt, Taipei, Enschede.'],
+   ['2019–25','Urati Laboratori (cofundadora)','Instal·lacions escèniques: <a href="#/urati">veure arxiu</a>.'],
+   ['2021–24','Escultura inflable','Playful Invasion, G, Núcleo.'],
+   ['2022','Pràctiques a l\'estudi de Miet Warlop (Brussel·les)',''],
+   ['2023','Títol Superior en Art Dramàtic, Institut del Teatre','Especialitat d\'Escenografia.'],
+   ['2022–','Visuals: Forma falsa i Cortexxx','Paisatge, arxiu i visuals analògics; versió club en directe.'],
+   ['2024–26','Escenografia amb companyies de teatre visual i dansa','Monte Isla, Las Huecas, Mucha Muchacha, Alba Ramió.'],
+  ];
+  return `<h1>Trajectòria</h1><p class="lead">El recorregut, de l'escultura a l'escena i a la imatge en moviment.</p>
+  <div class="tl">${E.map(e=>`<div><b>${e[0]}</b> <strong>${e[1]}</strong><br><span style="color:#555">${e[2]}</span></div>`).join('')}</div>
+  <h2>Exposicions seleccionades</h2><p>2024 FREE, Konvent · 2022 MXJ, Mutuo · 2021 Suaves, Mutuo · 2020 Placer-es, Mutuo · 2017 MXJ, Untitled… <a href="#/sobre">(llista completa plegable)</a></p>
+  <h2>Performances i instal·lacions seleccionades</h2><p>Llista completa per anys, plegada per defecte (la de la web actual).</p>`;
+}
+
+function about(){
+  const row=(a,b,c='')=>`<div class="ab-row"><span>${a}</span><div>${b}${c?`<small>${c}</small>`:''}</div></div>`;
+  return `<div class="ab">
+  <div class="pj-title"><span class="arr">→</span><h1>Marta Lofi</h1></div>
+  <div class="ab-top">
+   <div>${IMG.retrat?pic(IMG.retrat[0]):ph('[retrat de Marta]')}</div>
+   <div class="ab-txt"><div class="ab-id"><div class="m-y ab-born">Reus, 1991</div><div class="m-c"><span>Escenògrafa</span> <span>Figurinista</span> <span>Artista visual · VJ</span></div></div>
+   <div class="ab-st"><p>El meu treball es desenvolupa entre la plàstica escènica i les arts visuals. Treballo des del disseny i la conceptualització fins a la realització de les peces en les quals estic involucrada.</p><p>La meva pràctica al llarg dels anys s'ha anat desenvolupant des de les exploracions gràfiques del collage i la pintura, i ha evolucionat cap a un treball escultòric i, posteriorment, escènic. Això m'ha portat a desenvolupar part de la meva obra en contextos performatius, entenent l'escenografia i el vestuari com a peces escultòriques. El meu pas per la Universitat de Belles Arts i l'Institut del Teatre ha contribuït a consolidar aquests dos conceptes.</p><p>Actualment em defineixo com a escenògrafa i treballo amb companyies de teatre visual i dansa. Desenvolupo una línia pròpia d'escultura inflable i treballo amb visuals analògics en directe i imatges en moviment.</p></div>
+</div>
+  </div>
+
+    <section class="ab2"><h3><i>01</i>Estudis</h3>
+   <div class="ab2-edu">
+    ${[['2023','Títol Superior en Art Dramàtic, Escenografia','Institut del Teatre, Barcelona'],['2009–13','Belles Arts, escultura','Universitat de Barcelona'],['2022','Pràctiques a l\'estudi de Miet Warlop','Brussel·les'],['2015–16','CPO d\'imatgeria festiva popular catalana','La Massana, Barcelona'],['2018–20','Formacions','Tèxtil per a teatre i cinema, tints naturals, titelles de gran format']].map(([y,t,w])=>`<div><em>${y}</em><b>${t}</b><small>${w}</small></div>`).join('')}
+   </div></section>
+
+  <section class="ab2"><h3><i>02</i>Companyies</h3>
+   <p class="ab2-cos">${['Insectotròpics','Urati Laboratori','Monte Isla','Mucha Muchacha','Col·lectiu Las Huecas','Escarlata Circus','Alba Ramió i Güell'].map(c=>`<span>${c}</span>`).join('')}</p></section>
+
+  <section class="ab2"><h3><i>03</i>Llocs on he treballat</h3>
+   <div class="ab2-places">
+    <div><b>Barcelona</b><p>Mercat de les Flors (Grec), Fundació Joan Brossa, El Born CCM, El Graner, Sala Atrium, Antic Teatre, CCCB, Pl. Catalunya</p></div>
+    <div><b>Catalunya</b><p>FiraTàrrega · Temporada Alta (Banyoles) · Festival TNT (Terrassa) · Konvent (Cal Rosal) · Celrà</p></div>
+    <div><b>Madrid</b><p>Centro Dramático Nacional (Valle-Inclán) · Condeduque</p></div>
+    <div><b>Internacional</b><p>Porto (FITEI) · Covilhã · Frankfurt · Budapest (Sziget) · Taipei · Enschede · Groningen · Brussel·les</p></div>
+   </div></section>
+
+  <section class="ab2 two"><div><h3><i>04</i>Docència</h3><p class="ab2-t">CCCB (tallers amb IA) · Institut Escola Eixample (EN RESiDÈNCiA) · Institut Severo Ochoa</p></div></section>
+
+  <section class="ab2"><h3><i>05</i>Descàrregues</h3>
+   <div class="ab2-dl"><a href="descarregues/CV_Marta_Lopez_Figueras_2026.pdf" target="_blank" rel="noopener" download>CV (PDF) ↓</a><a href="descarregues/MartaLofi_Portfoli_Escenografia_2026.pdf" target="_blank" rel="noopener" download>Portfoli escenografia 2026 (PDF) ↓</a></div></section>
+
+  <section class="ab2 ab2-contact"><h3><i>06</i>Contacte</h3>
+   <div><p class="ab2-mail">marta.lofi@gmail.com</p><p class="ab2-ig">@marta_lofi</p></div></section>
+  </div>`;
+}
+
+const ORI={"img/riure-canibal/1.jpg": "h", "img/riure-canibal/2.jpg": "h", "img/riure-canibal/3.jpg": "h", "img/riure-canibal/4.jpg": "h", "img/riure-canibal/5.jpg": "h", "img/riure-canibal/6.jpg": "h", "img/riure-canibal/7.jpg": "h", "img/riure-canibal/8.jpg": "h", "img/riure-canibal/9.jpg": "h", "img/riure-canibal/10.jpg": "h", "img/riure-canibal/11.jpg": "h", "img/riure-canibal/12.jpg": "h", "img/conferencia-ocells/1.jpg": "h", "img/conferencia-ocells/2.jpg": "h", "img/conferencia-ocells/3.jpg": "h", "img/conferencia-ocells/4.jpg": "h", "img/conferencia-ocells/5.jpg": "h", "img/conferencia-ocells/6.jpg": "h", "img/conferencia-ocells/7.jpg": "h", "img/conferencia-ocells/8.jpg": "h", "img/conferencia-ocells/9.jpg": "h", "img/conferencia-ocells/10.jpg": "h", "img/conferencia-ocells/11.jpg": "h", "img/conferencia-ocells/12.jpg": "h", "img/cuerpo-sin-talento/1.jpg": "h", "img/cuerpo-sin-talento/2.jpg": "h", "img/cuerpo-sin-talento/3.jpg": "v", "img/cuerpo-sin-talento/4.jpg": "v", "img/cuerpo-sin-talento/5.jpg": "h", "img/cuerpo-sin-talento/6.jpg": "v", "img/cuerpo-sin-talento/7.jpg": "v", "img/cuerpo-sin-talento/8.jpg": "v", "img/cuerpo-sin-talento/9.jpg": "v", "img/cuerpo-sin-talento/10.jpg": "v", "img/cuerpo-sin-talento/11.jpg": "v", "img/cuerpo-sin-talento/12.jpg": "h", "img/rodols/1.jpg": "h", "img/rodols/2.jpg": "h", "img/rodols/3.jpg": "h", "img/rodols/4.jpg": "h", "img/rodols/5.jpg": "h", "img/rodols/6.jpg": "v", "img/batec-memoria/1.jpg": "h", "img/batec-memoria/2.jpg": "h", "img/batec-memoria/3.jpg": "v", "img/batec-memoria/4.jpg": "v", "img/batec-memoria/5.jpg": "h", "img/batec-memoria/6.jpg": "h", "img/batec-memoria/7.jpg": "h", "img/batec-memoria/8.jpg": "h", "img/batec-memoria/9.jpg": "v", "img/batec-memoria/10.jpg": "v", "img/batec-memoria/11.jpg": "v", "img/batec-memoria/12.jpg": "h", "img/nucleo/1.jpg": "h", "img/nucleo/2.jpg": "h", "img/nucleo/3.jpg": "h", "img/nucleo/4.jpg": "v", "img/nucleo/5.jpg": "h", "img/nucleo/6.jpg": "h", "img/nucleo/7.jpg": "h", "img/g/1.jpg": "h", "img/g/2.jpg": "h", "img/g/3.jpg": "h", "img/g/4.jpg": "h", "img/g/5.jpg": "h", "img/g/6.jpg": "h", "img/g/7.jpg": "h", "img/g/8.jpg": "h", "img/g/9.jpg": "v", "img/g/10.jpg": "h", "img/g/11.jpg": "v", "img/g/12.jpg": "h", "img/playful/1.jpg": "h", "img/playful/2.jpg": "h", "img/playful/3.jpg": "h", "img/playful/4.jpg": "h", "img/playful/5.jpg": "h", "img/playful/6.jpg": "h", "img/playful/7.jpg": "v", "img/playful/8.jpg": "v", "img/playful/9.jpg": "v", "img/ouk-topos/1.jpg": "h", "img/ouk-topos/2.jpg": "v", "img/ouk-topos/3.jpg": "h", "img/ouk-topos/4.jpg": "v", "img/ouk-topos/5.jpg": "h", "img/forma-falsa/1.jpg": "h", "video/forma-falsa-1.mp4|img/forma-falsa/pv1.jpg": "h", "video/forma-falsa-2.mp4|img/forma-falsa/pv2.jpg": "h", "video/forma-falsa-3.mp4|img/forma-falsa/pv3.jpg": "h", "video/forma-falsa-4.mp4|img/forma-falsa/pv4.jpg": "h", "img/forma-falsa/r1.jpg": "h", "img/forma-falsa/r2.jpg": "h", "img/forma-falsa/r3.jpg": "v", "img/forma-falsa/r4.jpg": "h", "img/forma-falsa/2.jpg": "h", "img/forma-falsa/3.jpg": "v", "img/forma-falsa/4.jpg": "h", "img/forma-falsa/5.jpg": "v", "img/forma-falsa/8.jpg": "h", "img/forma-falsa/9.jpg": "h", "img/forma-falsa/10.jpg": "h", "img/forma-falsa/11.jpg": "h", "img/tardigrados/1.jpg": "h", "img/tardigrados/2.jpg": "h", "img/tardigrados/3.jpg": "h", "img/tardigrados/4.jpg": "h", "img/tardigrados/5.jpg": "h", "img/tardigrados/6.jpg": "h", "img/tardigrados/7.jpg": "h", "img/tardigrados/8.jpg": "h", "img/tardigrados/9.jpg": "h", "img/tardigrados/10.jpg": "h", "img/tardigrados/11.jpg": "h", "img/nhtma/1.jpg": "h", "img/nhtma/2.jpg": "h", "img/nhtma/3.jpg": "v", "img/nhtma/4.jpg": "h", "img/nhtma/5.jpg": "h", "img/nhtma/6.jpg": "v", "img/nhtma/7.jpg": "h", "img/nhtma/8.jpg": "h", "img/nhtma/9.jpg": "h", "img/el-sol/1.jpg": "h", "img/el-sol/2.jpg": "h", "img/el-sol/3.jpg": "h", "img/el-sol/4.jpg": "h", "img/el-sol/5.jpg": "h", "img/el-sol/6.jpg": "h", "img/el-sol/7.jpg": "h", "img/el-sol/8.jpg": "h", "img/el-sol/9.jpg": "h", "img/el-sol/10.jpg": "h", "img/el-sol/11.jpg": "h", "img/el-sol/12.jpg": "h", "img/eterns-profetes/1.jpg": "h", "img/eterns-profetes/2.jpg": "h", "img/eterns-profetes/3.jpg": "h", "img/eterns-profetes/4.jpg": "h", "img/eterns-profetes/5.jpg": "h", "img/eterns-profetes/6.jpg": "h", "img/eterns-profetes/7.jpg": "h", "img/relatos/1.jpg": "v", "img/relatos/2.jpg": "v", "img/relatos/3.jpg": "h", "img/relatos/4.jpg": "h", "img/relatos/5.jpg": "h", "img/relatos/6.jpg": "v", "img/cridaran-1/1.jpg": "v", "img/cridaran-1/2.jpg": "v", "img/cridaran-1/3.jpg": "v", "img/cridaran-1/4.jpg": "h", "img/cridaran-1/5.jpg": "h", "img/cridaran-1/6.jpg": "h", "img/cridaran-1/7.jpg": "h", "img/cridaran-1/8.jpg": "h", "img/cridaran-1/9.jpg": "h", "img/cridaran-1/10.jpg": "v", "img/cridaran-2/1.jpg": "h", "img/cridaran-2/2.jpg": "h", "img/cridaran-2/3.jpg": "h", "img/cridaran-2/4.jpg": "h", "img/cridaran-2/5.jpg": "h", "img/cridaran-2/6.jpg": "v", "img/cridaran-3/1.jpg": "h", "img/cridaran-3/2.jpg": "h", "img/cridaran-3/3.jpg": "h", "img/cridaran-3/4.jpg": "h", "img/cridaran-3/5.jpg": "h", "img/cridaran-3/6.jpg": "h", "img/cridaran-3/7.jpg": "h", "img/cridaran-3/8.jpg": "h", "img/cridaran-3/9.jpg": "h", "img/cridaran-3/10.jpg": "h", "img/cridaran-3/11.jpg": "h", "img/cridaran-3/12.jpg": "h", "img/retrat/1.jpg": "v", "img/urati-portada/1.jpg": "v", "img/cortexxx/1.jpg": "h", "video/cortexxx-6.mp4|img/cortexxx/v6.jpg": "h", "video/cortexxx-7.mp4|img/cortexxx/v7.jpg": "h", "video/cortexxx-1.mp4|img/cortexxx/v1.jpg": "h", "img/cortexxx/2.jpg": "h", "img/cortexxx/3.jpg": "h", "img/cortexxx/4.jpg": "h", "img/cortexxx/5.jpg": "h", "img/cortexxx/6.jpg": "h", "img/cortexxx/7.jpg": "h", "img/cortexxx/8.jpg": "h", "img/cortexxx/9.jpg": "h", "img/cantar-de-gesta/1.jpg": "h", "img/cantar-de-gesta/2.jpg": "h", "img/cantar-de-gesta/3.jpg": "h", "img/cantar-de-gesta/4.jpg": "h", "img/cantar-de-gesta/5.jpg": "h", "img/cantar-de-gesta/6.jpg": "h", "img/cantar-de-gesta/7.jpg": "h", "img/cantar-de-gesta/8.jpg": "h", "img/cantar-de-gesta/9.jpg": "h", "img/cantar-de-gesta/10.jpg": "h", "img/g/13.jpg": "h", "img/g/14.jpg": "h", "video/cortexxx-sameheads_261.mp4|img/cortexxx/p-sameheads_261.jpg": "h", "video/cortexxx-sameheads_262.mp4|img/cortexxx/p-sameheads_262.jpg": "h", "video/cortexxx-sameheads_266.mp4|img/cortexxx/p-sameheads_266.jpg": "h", "video/cortexxx-sameheads_267.mp4|img/cortexxx/p-sameheads_267.jpg": "h", "video/cortexxx-sameheads_268.mp4|img/cortexxx/p-sameheads_268.jpg": "h", "video/cortexxx-sameheads_2610.mp4|img/cortexxx/p-sameheads_2610.jpg": "h", "video/cortexxx-sameheads_2616.mp4|img/cortexxx/p-sameheads_2616.jpg": "h", "video/cortexxx-sameheads_2617.mp4|img/cortexxx/p-sameheads_2617.jpg": "h", "video/cortexxx-sameheads_2618.mp4|img/cortexxx/p-sameheads_2618.jpg": "h", "video/cortexxx-b-v-d1.mp4|img/cortexxx/p-b-v-d1.jpg": "h", "video/cortexxx-b-v-d5.mp4|img/cortexxx/p-b-v-d5.jpg": "h", "video/cortexxx-coconauta.mp4|img/cortexxx/p-coconauta.jpg": "h", "video/cortexxx-nz-011.mp4|img/cortexxx/p-nz-011.jpg": "h", "video/cortexxx-nz-011-b.mp4|img/cortexxx/p-nz-011-b.jpg": "h", "video/cortexxx-nz-012.mp4|img/cortexxx/p-nz-012.jpg": "h", "video/cortexxx-nz-013.mp4|img/cortexxx/p-nz-013.jpg": "h", "video/cortexxx-nz-013-b.mp4|img/cortexxx/p-nz-013-b.jpg": "h", "video/cortexxx-k-klub.mp4|img/cortexxx/p-k-klub.jpg": "h", "video/cortexxx-refugi-sonor.mp4|img/cortexxx/p-refugi-sonor.jpg": "h", "video/cortexxx-coconauta-12.mp4|img/cortexxx/p-coconauta-12.jpg": "h", "video/cortexxx-coconauta-13.mp4|img/cortexxx/p-coconauta-13.jpg": "h", "video/cortexxx-nz-015.mp4|img/cortexxx/p-nz-015.jpg": "h", "video/cortexxx-refugi-sonor-6.mp4|img/cortexxx/p-refugi-sonor-6.jpg": "h", "video/cortexxx-refugi-sonor-7.mp4|img/cortexxx/p-refugi-sonor-7.jpg": "h", "video/cortexxx-coconauta-3.mp4|img/cortexxx/p-coconauta-3.jpg": "h", "video/cortexxx-refugi-sonor-8.mp4|img/cortexxx/p-refugi-sonor-8.jpg": "h", "video/forma-falsa-fr-2.mp4|img/forma-falsa/p-fr-2.jpg": "h", "video/forma-falsa-fr-8.mp4|img/forma-falsa/p-fr-8.jpg": "h", "video/forma-falsa-fr-10.mp4|img/forma-falsa/p-fr-10.jpg": "h", "video/forma-falsa-fr-12.mp4|img/forma-falsa/p-fr-12.jpg": "h", "video/forma-falsa-fr-14.mp4|img/forma-falsa/p-fr-14.jpg": "h", "video/forma-falsa-fr-15.mp4|img/forma-falsa/p-fr-15.jpg": "h", "video/forma-falsa-fr-18.mp4|img/forma-falsa/p-fr-18.jpg": "h", "video/forma-falsa-fr-31.mp4|img/forma-falsa/p-fr-31.jpg": "h", "video/forma-falsa-fr-n16.mp4|img/forma-falsa/p-fr-n16.jpg": "h", "video/forma-falsa-ip-6088.mp4|img/forma-falsa/p-ip-6088.jpg": "v", "video/forma-falsa-ip-6091.mp4|img/forma-falsa/p-ip-6091.jpg": "v", "video/forma-falsa-im-0850.mp4|img/forma-falsa/p-im-0850.jpg": "h", "video/forma-falsa-im-0894.mp4|img/forma-falsa/p-im-0894.jpg": "h", "video/forma-falsa-im-0903.mp4|img/forma-falsa/p-im-0903.jpg": "h", "video/forma-falsa-im-0906.mp4|img/forma-falsa/p-im-0906.jpg": "h", "img/forma-falsa/12.jpg": "h", "img/cuerpo-sin-talento/13.jpg": "h", "img/cuerpo-sin-talento/14.jpg": "h", "img/cuerpo-sin-talento/15.jpg": "v", "img/cantar-de-gesta/11.jpg": "h", "img/cantar-de-gesta/12.jpg": "h", "img/cantar-de-gesta/13.jpg": "h", "img/cantar-de-gesta/14.jpg": "h", "img/cantar-de-gesta/15.jpg": "h", "img/cantar-de-gesta/16.jpg": "h", "img/cantar-de-gesta/17.jpg": "h", "img/cantar-de-gesta/18.jpg": "h", "img/cantar-de-gesta/19.jpg": "h"};
+const MOS={'forma-falsa':{left:['img/forma-falsa/9.jpg','img/forma-falsa/11.jpg','img/forma-falsa/12.jpg'],right:'img/forma-falsa/10.jpg'}};
+function project(id){
+  const p=P.find(x=>x.id===id); if(!p) return '<h1>No trobat</h1>';
+  const back={esc:'/escenografia',vis:'/visuals',ins:'/instalacions'}[p.type];
+  const imgs=IMG[p.id]||[], cat=p.urati?'Urati Laboratori':TYPE_LABEL[p.type];
+  const fig=(src,i)=>src?(src.includes('|')?`<figure><video src="${src.split('|')[0]}" poster="${src.split('|')[1]}" class="gv" muted loop playsinline preload="auto" style="width:100%;display:block;background:#000;cursor:pointer"></video><figcaption>(${String(i).padStart(2,'0')})</figcaption></figure>`:`<figure><img src="${src}" loading="lazy" alt=""><figcaption>(${String(i).padStart(2,'0')})</figcaption></figure>`):`<figure class="ph">${p.video&&i===1?'[vídeo principal]':'[imatge '+i+']'}</figure>`;
+  const isV=x=>ORI[x]==='v';
+  const ordered=imgs.filter(x=>!isV(x)).concat(imgs.filter(isV));
+  const first=ordered.length?ordered.slice(0,2):[null,null];
+  const restH=ordered.slice(2).filter(x=>!isV(x)), restV=ordered.slice(2).filter(isV);
+  const desc=(dsc(p.id)||p.desc||'Text breu del projecte (de prova): de què va, quin és el concepte i què va fer Marta.').split(/<br\s*\/?>\s*<br\s*\/?>|\n\n/).map(x=>`<p>${x}</p>`).join('');
+  return `<div class="pj"><a class="back" href="#${p.urati?'/urati':back}">← ${cat}</a>
+  <div class="pj-top">
+   <div class="pj-title"><span class="arr">→</span><h1>${p.t}</h1></div>
+   <div class="pj-meta"><div class="m-y">${p.yl||p.y}</div><div class="m-r">${p.role}</div><div class="m-c"><span>${cat}</span></div><div class="m-w">${p.who}</div>${p.where?`<div class="m-l">${p.where}</div>`:''}</div>
+   <div class="pj-desc${desc.length<1700?' short':''}">${desc}</div>
+  </div>
+  <div class="pj-pair${first.length<2?' one':''}">${first.map((s,i)=>fig(s,i+1)).join('')}</div>
+  ${CRED[p.id]===''?'':`<div class="pj-top pj-cred"><div class="lbl">Crèdits</div><div></div><div class="txt">${(CRED[p.id]&&cred(p.id))||'Direcció · Il·luminació · So · Producció · Fotografies…<br>(aquí van tots els crèdits, com al portfoli)'}</div></div>`}
+  ${SALA[p.id]?`<h2>Full de sala</h2>${SALA[p.id].map(d=>`<p class="m">${d.t}</p><div class="sala">${d.pages.map(x=>`<a href="${x}" target="_blank"><img src="${x}" loading="lazy" alt=""></a>`).join('')}</div>`).join('')}`:''}
+  ${(()=>{const mo=MOS[p.id],L=mo?mo.left:[],R=mo?mo.right:null,m0=restH.filter(x=>!(L.includes(x)||x===R)),t3=!mo&&m0.length>=3&&m0.length%2===1,main=t3?m0.slice(0,-3):m0,tail=t3?m0.slice(-3):[],n=3+main.length;return (main.length?`<div class="pj-pair" style="margin-top:46px">${main.map((s,i)=>fig(s,i+3)).join('')}</div>`:'')+(tail.length?`<div class="pj-pair v" style="margin-top:${main.length?12:46}px">${tail.map((s,i)=>fig(s,n+i)).join('')}</div>`:'')+(mo?`<div class="pj-mos" style="margin-top:${main.length?12:46}px"><div class="stk">${L.map((s,i)=>fig(s,n+(i?i+1:0))).join('')}</div>${fig(R,n+1)}</div>`:'')})()}
+  ${restV.length?`<div class="pj-pair v${restV.length===4?' v4':''}" style="margin-top:46px">${restV.map((s,i)=>fig(s,i+3+restH.length)).join('')}</div>`:''}
+  <h2>Altres projectes</h2><div class="grid">${P.filter(x=>x.type===p.type&&!!x.urati===!!p.urati&&x.id!==p.id).slice(0,3).map(card).join('')}</div></div>`;
+}
+/* ---------- i18n (ES / EN) ---------- */
+const RL={"Acompanyament coreogràfic": ["Acompañamiento coreográfico", "Choreographic support"], "Acompanyament de dramatúrgia i interpretació": ["Acompañamiento de dramaturgia e interpretación", "Dramaturgy and performance support"], "Acompanyament dramatúrgic": ["Acompañamiento dramatúrgico", "Dramaturgical support"], "Acròbates – suspensió capil·lar": ["Acróbatas – suspensión capilar", "Acrobats – hair suspension"], "Acting": ["Actuación", "Acting"], "Actriu i textos": ["Actriz y textos", "Actress and texts"], "Ajudantia de dramatúrgia": ["Ayudantía de dramaturgia", "Assistant dramaturg"], "Amb la participació dels alumnes": ["Con la participación de los alumnos", "With the participation of the students"], "Assessoria artística": ["Asesoría artística", "Artistic advice"], "Autoria i escenografia": ["Autoría y escenografía", "Authorship and scenography"], "Autoria, direcció i interpretació": ["Autoría, dirección e interpretación", "Authorship, direction and performance"], "Autors": ["Autores", "Authors"], "Cap de producció i ajudant de direcció artística": ["Jefatura de producción y ayudantía de dirección artística", "Head of production and assistant artistic director"], "Codificació creativa (AAASeed)": ["Codificación creativa (AAASeed)", "Creative coding (AAASeed)"], "Col·laboració en la recerca": ["Colaboración en la investigación", "Research collaboration"], "Col·laboradors": ["Colaboradores", "Collaborators"], "Composició musical": ["Composición musical", "Music composition"], "Composició musical i música en directe": ["Composición musical y música en directo", "Music composition and live music"], "Comunicació": ["Comunicación", "Communication"], "Concepte": ["Concepto", "Concept"], "Concepte i interpretació": ["Concepto e interpretación", "Concept and performance"], "Concepte i llum": ["Concepto y luz", "Concept and lighting"], "Concepte i llums": ["Concepto y luces", "Concept and lighting"], "Concepte i vídeo": ["Concepto y vídeo", "Concept and video"], "Concepte, text, llum i vídeo": ["Concepto, texto, luz y vídeo", "Concept, text, lighting and video"], "Confecció": ["Confección", "Sewing"], "Construcció": ["Construcción", "Construction"], "Construcció del diorama": ["Construcción del diorama", "Diorama construction"], "Construcció estructures": ["Construcción de estructuras", "Structure construction"], "Coproducció": ["Coproducción", "Co-production"], "Creació": ["Creación", "Creation"], "Creació i direcció": ["Creación y dirección", "Creation and direction"], "Creació visual i lumínica": ["Creación visual y lumínica", "Visual and lighting creation"], "Dibuix en directe i light painting": ["Dibujo en directo y light painting", "Live drawing and light painting"], "Direcció": ["Dirección", "Direction"], "Direcció artística": ["Dirección artística", "Artistic direction"], "Direcció executiva": ["Dirección ejecutiva", "Executive direction"], "Direcció i disseny sonor": ["Dirección y diseño sonoro", "Direction and sound design"], "Direcció i dramatúrgia": ["Dirección y dramaturgia", "Direction and dramaturgy"], "Disseny d'escenografia": ["Diseño de escenografía", "Set design"], "Disseny de vestuari": ["Diseño de vestuario", "Costume design"], "Disseny gràfic": ["Diseño gráfico", "Graphic design"], "Disseny i construcció": ["Diseño y construcción", "Design and construction"], "Disseny llums": ["Diseño de luces", "Lighting design"], "Disseny so": ["Diseño de sonido", "Sound design"], "Disseny sonor": ["Diseño sonoro", "Sound design"], "Disseny sonor i tecnològic": ["Diseño sonoro y tecnológico", "Sound and technology design"], "Disseny vídeo": ["Diseño de vídeo", "Video design"], "Distribució": ["Distribución", "Distribution"], "Dramatúrgia": ["Dramaturgia", "Dramaturgy"], "Escenografia": ["Escenografía", "Scenography"], "Escenografia i disseny gràfic": ["Escenografía y diseño gráfico", "Scenography and graphic design"], "Escenografia i utillatge": ["Escenografía y utilería", "Scenography and props"], "Escenografia i vídeo": ["Escenografía y vídeo", "Scenography and video"], "Escenografia, vestuari i espai escènic": ["Escenografía, vestuario y espacio escénico", "Scenography, costume and stage space"], "Escultura inflable": ["Escultura hinchable", "Inflatable sculpture"], "Espai sonor": ["Espacio sonoro", "Sound space"], "Espai sonor i disseny interactiu": ["Espacio sonoro y diseño interactivo", "Sound space and interactive design"], "Estilisme": ["Estilismo", "Styling"], "Forn": ["Horno", "Oven"], "Foto": ["Foto", "Photo"], "Fotografia": ["Fotografía", "Photography"], "Fotografies": ["Fotografías", "Photographs"], "Idea i creació": ["Idea y creación", "Idea and creation"], "Idea i direcció": ["Idea y dirección", "Idea and direction"], "Il·luminació": ["Iluminación", "Lighting"], "Interpretació": ["Interpretación", "Performance"], "Intèrpret": ["Intérprete", "Performer"], "Intèrprets": ["Intérpretes", "Performers"], "Llum i vídeo": ["Luz y vídeo", "Lighting and video"], "Llums": ["Luces", "Lighting"], "Material": ["Material", "Material"], "Mediació": ["Mediación", "Mediation"], "Mides": ["Medidas", "Dimensions"], "Moviment escènic": ["Movimiento escénico", "Stage movement"], "Música": ["Música", "Music"], "Música en directe": ["Música en directo", "Live music"], "Patrocinadors": ["Patrocinadores", "Sponsors"], "Producció": ["Producción", "Production"], "Producció executiva": ["Producción ejecutiva", "Executive production"], "Professores": ["Profesoras", "Teachers"], "Realització audiovisual": ["Realización audiovisual", "Audiovisual production"], "Realització i concepte plàstic": ["Realización y concepto plástico", "Plastic realisation and concept"], "Suport dramatúrgic": ["Apoyo dramatúrgico", "Dramaturgical support"], "Text i direcció": ["Texto y dirección", "Text and direction"], "Text i interpretació": ["Texto e interpretación", "Text and performance"], "Tutors": ["Tutores", "Tutors"], "Tècnic i programació de llums": ["Técnico y programación de luces", "Lighting technician and programming"], "Tècnic so i vídeo, suport direcció artística": ["Técnico de sonido y vídeo, apoyo a la dirección artística", "Sound and video technician, artistic direction support"], "Vestuari": ["Vestuario", "Costume"], "Vestuari i direcció d'art film 360º": ["Vestuario y dirección de arte del film 360º", "Costume and art direction of the 360º film"], "Vestuari, atrezzo i efectes": ["Vestuario, atrezo y efectos", "Costume, props and effects"], "Vestuaris inflables": ["Vestuarios hinchables", "Inflatable costumes"], "Vídeo": ["Vídeo", "Video"]}, CV={"tela de polièster de 80 g/m² cosida i aire": ["tela de poliéster de 80 g/m² cosida y aire", "sewn 80 g/m² polyester fabric and air"], "Escola Superior de Tècniques de les Arts de l'Espectacle (ESTAE)": ["Escuela Superior de Técnicas de las Artes del Espectáculo (ESTAE)", "Higher School of Performing Arts Techniques (ESTAE)"], "Associació d'Autors d'Il·luminació (AAI), FLUGE": ["Asociación de Autores de Iluminación (AAI), FLUGE", "Lighting Authors Association (AAI), FLUGE"]}, DT={"ouk-topos": ["Utopía deriva de las palabras griegas ouk y topos, «no» y «lugar»: el lugar que no existe. Ouk-topos nos habla de un lugar, de una ciudad inexistente que representa un mundo irreal e idealizado, volátil. Reflexiona sobre la ciudad donde la luz artificial es un símbolo de humanidad, de civilización. La ciudad invisible invertida surge del estanque, contrapuesta a la ciudad suspendida.", "Utopia derives from the Greek words ouk and topos, 'no' and 'place': the place that does not exist. Ouk-topos tells us about a place, a non-existent city that represents an unreal, idealised, volatile world. It reflects on the city where artificial light is a symbol of humanity, of civilisation. The inverted invisible city emerges from the pond, in contrast to the suspended city."], "el-sol": ["¿Se puede, literalmente, soñar despierto? Un verso de Joan Brossa daba título a una propuesta que pretendía aproximarse al mundo de los sueños de una manera artificial. La técnica como subversión de la mirada inconsciente, donde la realidad virtual se convertía en el motor para profundizar en el espacio más oculto de nuestra conciencia, partiendo de las imágenes hipnagógicas del poeta y de su amiga médium Josefa Tolrà. Los paisajes plásticos y sonoros generados de forma artesanal, con maquetas hechas de basura reciclada, nos permitían asomarnos a un territorio que siempre nos ha estado vetado, el del sueño lúcido. La invitación al público era tumbarse y, entre ruinas y a la vista de todos, dormirse sin cerrar los ojos.", "Is it possible, literally, to dream while awake? A line by Joan Brossa gave its title to a piece that sought to approach the world of dreams in an artificial way. Technique as a subversion of the unconscious gaze, where virtual reality became the engine for delving into the most hidden space of our consciousness, starting from the hypnagogic images of the poet and his friend the medium Josefa Tolrà. The plastic and sound landscapes, crafted by hand with models made from recycled rubbish, let us peer into a territory that has always been closed to us, that of lucid dreaming. The audience was invited to lie down and, among ruins and in full view of everyone, fall asleep without closing their eyes."], "nhtma": ["No hay tierra más allá fue una instalación escénica hecha de dioramas pensados para el siglo XXI. Construyendo la narrativa en estrecha conversación con menores migrantes, quisimos captar la fugacidad del sueño y el dolor del cuerpo que migra. En este ejercicio de recontextualización, cada diorama tenía su dramaturgia, iluminación y partitura, y se convertían en puertas entreabiertas a la barbarie y a la acogida. Las voces, depositadas con cuidado en objetos como zapatos, libros o juguetes, emergían desde dentro pidiendo ser escuchadas. El antiguo lema del Reino de España, con regusto de promesa y de mentalidad colonial, es el marco de pensamiento que, lejos de desaparecer, se sigue encontrando en la base de grandes tragedias contemporáneas. Los dioramas como puentes simbólicos entre dos mares y dos maneras de ahogarse.", "No hay tierra más allá was a stage installation made of dioramas conceived for the twenty-first century. Building the narrative in close conversation with migrant minors, we wanted to capture the fleetingness of the dream and the pain of the migrating body. In this exercise of recontextualisation, each diorama had its own dramaturgy, lighting and score, and became a half-open door onto barbarity and welcome. The voices, placed with care in objects such as shoes, books or toys, emerged from within asking to be heard. The old motto of the Kingdom of Spain, with an aftertaste of promise and colonial mentality, is the frame of thought that, far from disappearing, is still found at the root of great contemporary tragedies. The dioramas as symbolic bridges between two seas and two ways of drowning."], "rodols": ["El público es invitado a una prospección lúdica y desacomplejada de los fundamentos de la imaginación y la audacia. Una pieza de calle rodeada por una proyección audiovisual de 360º. El circo planteado como el juego escondido tras las apariencias. Un viaje «circnematográfico» que despierta el deseo de vivir en un mundo más libre y más emocionante.", "The audience is invited on a playful, uninhibited exploration of the foundations of imagination and daring. A street piece surrounded by a 360º audiovisual projection. Circus as the game hidden behind appearances. A 'circnematographic' journey that awakens the desire to live in a freer, more exciting world."], "cavitat-f": ["Pieza escénica inmersiva que explora la movilidad del dolor. Propone un espacio de mediación escénica que busca invocarlo y habitarlo en un lugar compartido con el público: un espacio de resonancia donde las cavidades —físicas, emocionales y simbólicas— pueden emerger, ser escuchadas y experimentadas.", "An immersive stage piece that explores the mobility of pain. It proposes a space of stage mediation that seeks to invoke and inhabit pain in a place shared with the audience: a space of resonance where cavities — physical, emotional and symbolic — can emerge, be heard and be experienced."], "cuerpo-sin-talento": ["Parte del mito de Epimeteo y Prometeo: el ser humano, un cuerpo sin defensas que recibe el fuego robado a los dioses. Un cuerpo precario que sostiene en las manos una virtud ajena, la herramienta con la que se enfrenta a la hostilidad del mundo. Monte Isla se pregunta cómo poner el cuerpo en escena.", "It starts from the myth of Epimetheus and Prometheus: the human being, a defenceless body that receives the fire stolen from the gods. A precarious body holding in its hands a borrowed virtue, the tool with which it confronts the hostility of the world. Monte Isla asks how to put the body on stage."], "conferencia-ocells": ["Espectáculo inspirado en la obra homónima del poeta persa Farid al-Din Attar que, mediante proyecciones y sombras, narra la odisea de un grupo de pájaros que emprenden un viaje espiritual en busca de la divinidad Simurgh. Una metáfora de autoconocimiento que explora los límites, los miedos y las contradicciones humanas.", "A show inspired by the work of the same name by the Persian poet Farid al-Din Attar which, through projections and shadows, tells the odyssey of a group of birds who set out on a spiritual journey in search of the deity Simurgh. A metaphor for self-knowledge that explores human limits, fears and contradictions."], "cantar-de-gesta": ["Mucha Muchacha revisita la tradición de la épica para preguntarse cuáles son las gestas de nuestro tiempo. A través del cuerpo, la palabra y la música, la obra explora la necesidad de narrarnos, imaginar futuros posibles y construir comunidad desde el relato compartido.", "Mucha Muchacha revisits the epic tradition to ask what the deeds of our time are. Through body, word and music, the work explores the need to narrate ourselves, imagine possible futures and build community through shared storytelling."], "riure-canibal": ["Pieza donde confluyen comedia, thriller de terror psicológico y sátira política. La acción se sitúa en un teatro convertido en una precaria sala de espera de una convención internacional de la ultraderecha, donde los personajes, sometidos a sus propias escenificaciones, son conducidos al ridículo, al delirio y, finalmente, a su propia autodestrucción.", "A piece where comedy, psychological horror thriller and political satire converge. The action takes place in a theatre turned into a makeshift waiting room for an international far-right convention, where the characters, subjected to their own stagings, are led to ridicule, delirium and, finally, their own self-destruction."], "tardigrados": ["Tardígrads fue una propuesta escénica e instalativa que, a partir de un trabajo de investigación centrado en el territorio de El Prat, buscaba profundizar en las raíces del origen, el auge y el presente del diálogo entre ciudad y naturaleza. A partir de un diálogo pausado y azaroso con las personas mayores del territorio, edificamos desde sus testimonios un espacio material de memoria. Las mismas personas que dieron voz a la propuesta fueron invitadas a reunirse alrededor de una mesa donde, a través de diversos artilugios (como la realidad virtual, el espacio sonoro, la poética de los objetos o sus propias voces), confluían múltiples lenguajes y puntos de vista sobre el sentido de la ciudad y el recuerdo vivo de quienes todavía están.", "Tardígrads was a stage and installation piece that, based on research focused on the territory of El Prat, sought to delve into the roots of the origin, rise and present of the dialogue between city and nature. Through a slow, chance-driven dialogue with the older people of the territory, we built from their testimonies a material space of memory. The same people who gave voice to the piece were invited to gather around a table where, through various devices (such as virtual reality, sound space, the poetics of objects or their own voices), multiple languages and points of view converged on the meaning of the city and the living memory of those who are still there."], "eterns-profetes": ["Eterns profetes de la fatalitat fue una instalación audiovisual que se preguntaba: ¿cómo se puede visualizar la catástrofe? En el mundo que habitamos crecimos con la idea de una catástrofe inminente, donde el futuro solo vislumbraba la posibilidad de un campo en ruinas. Esta idea paralizadora, políticamente inserta, actúa como un ancla de la imaginación e impide a menudo que nuevas generaciones puedan imaginar nuevos futuros posibles. Partiendo del trabajo con adolescentes, nos interesaba sentir qué puede decir sobre este hecho un grupo de personas nacidas ya en el siglo XXI. La propuesta resultante era un calidoscopio de sus posiciones, recreadas en un trabajo visual inmersivo. Al acceder a la pieza, un cubo intensamente rojo y de una blancura glacial en su interior, nos enfrentábamos a la idea latente de la catástrofe para convertirla en una fuerza imaginativa de contención.", "Eterns profetes de la fatalitat was an audiovisual installation that asked: how can catastrophe be visualised? In the world we live in, we grew up with the idea of an imminent catastrophe, where the future only glimpsed the possibility of a field of ruins. This paralysing, politically embedded idea acts as an anchor on the imagination and often prevents new generations from imagining new possible futures. Starting from work with teenagers, we were interested in hearing what a group of people born already in the twenty-first century could say about this. The resulting piece was a kaleidoscope of their positions, recreated in an immersive visual work. On entering the piece, an intensely red cube with a glacial whiteness inside, we faced the latent idea of catastrophe in order to turn it into an imaginative force of containment."], "relatos": ["La historia de los territorios se constituye de dos elementos: los cuerpos que lo transitan y los espacios que los habitan. Esto es lo que observamos cuando profundizamos en la memoria de un territorio como La Marina, adentrándonos en el pasado, presente y futuro de este territorio, capturando los rastros dejados por sus luchas sociales y las huellas de sus movimientos de resistencia. Una instalación itinerante, diseñada como un confesionario sin templo, que a lo largo de varias jornadas transitó por diferentes espacios del barrio periférico, capturando memorias y rastros. Un artefacto que recogió, a partir de los relatos poéticos de sus habitantes y de los paisajes sonoros extraídos de la memoria del barrio, el testimonio de un espacio en constante tensión.", "The history of territories is made up of two elements: the bodies that move through it and the spaces that inhabit them. This is what we observe when we delve into the memory of a territory such as La Marina, going into its past, present and future, capturing the traces left by its social struggles and the marks of its resistance movements. An itinerant installation, designed as a confessional without a temple, which over several days travelled through different spaces of the peripheral neighbourhood, capturing memories and traces. An artefact that gathered, from the poetic accounts of its inhabitants and the soundscapes drawn from the neighbourhood's memory, the testimony of a space in constant tension."], "cridaran-1": ["Profundizar en el laboratorio vivo en que se convirtió la ciudad moderna, en su relato efímero, su estética de batalla o su emergencia teatral, es una manera de entender el latido del territorio y de quienes lo habitan. Esta propuesta inició un ciclo que tenía por máximo objetivo perseguir la materialidad de la virtualidad. Haciendo uso de los teléfonos móviles y de la realidad aumentada, la calle se convirtió en un espacio de recovecos emboscados en busca y captura. Y fue el lugar donde la piedra alcanzó una proyección mítica, de meteorito encaramado, donde la sensorialidad abandonaba el teatro para serpentear libre por la ciudad. Con esta primera acción, las pantallas empezaron a resquebrajarse para liberar las almas minerales contenidas.", "Delving into the living laboratory that the modern city became, in its ephemeral narrative, its battle aesthetics or its theatrical emergence, is a way of understanding the pulse of the territory and of those who live in it. This piece began a cycle whose main aim was to pursue the materiality of the virtual. Using mobile phones and augmented reality, the street became a space of ambushed twists and turns, of search and capture. And it was the place where the stone reached a mythical projection, like a perched meteorite, where sensoriality left the theatre to wind freely through the city. With this first action, the screens began to crack in order to free the mineral souls they contained."], "cridaran-2": ["¿Es posible dialogar con aquello que habitualmente no tiene voz? Esta conferencia performativa nos presentaba una entrevista singular: una presentadora conversaba con una invitada inesperada, una pantalla levitando en el centro del escenario. A través de este intercambio, se abrían interrogantes sobre la performatividad del poder, la virtualidad y las conexiones entre humanos, tecnología y naturaleza. La entrevista se desplegaba en medio de un humor patafísico donde elementos escénicos, dramatúrgicos y sonoros transformaban el encuentro en una experiencia sensorial y cuestionada, que forzaba al público a tomar posición. Observando el televisor colgado, un tótem cotidiano, nos preguntábamos: ¿habitamos el poder de forma consciente? ¿O es tan solo una fantasmagoría, un producto diseñado del que participamos de forma involuntaria? Y la pantalla, en su grieta, huía liberada de darnos respuesta.", "Is it possible to hold a dialogue with what usually has no voice? This performative lecture presented a singular interview: a host conversing with an unexpected guest, a screen levitating at the centre of the stage. Through this exchange, questions opened up about the performativity of power, virtuality and the connections between humans, technology and nature. The interview unfolded amid a pataphysical humour where stage, dramaturgical and sound elements turned the encounter into a sensory, questioning experience that forced the audience to take a position. Looking at the hanging television, an everyday totem, we asked ourselves: do we inhabit power consciously? Or is it merely a phantasmagoria, a designed product in which we take part involuntarily? And the screen, in its crack, escaped, freed from having to give us an answer."], "cridaran-3": ["Cridaran les pedres fue, en esencia, una investigación sobre las formas performativas del poder, y analizarlo es una cuestión compleja, ya que está constituido de la materia propia de los fantasmas. El poder es una noción abstracta, inmaterial; pero al mismo tiempo, profundamente presente, infiltrada entre cuerpos, miradas y palabras. Siguiendo nuestra investigación sobre la materialidad de la virtualidad, fuimos hasta el fin del mundo para entender sus entrañas. Una vez destripada la pantalla, la tierra nos volvió a acoger en su interior. Y al entrar, nos dimos cuenta de que las violencias virtuales que vemos en las pantallas salen del extractivismo sangrante de las cavernas. La instalación resultante fue un espacio flotante cercado, donde a través de la vibración y la imagen fluida invitábamos a cantar a las piedras.", "Cridaran les pedres (The Stones Will Cry Out) was, in essence, research into the performative forms of power, and analysing it is a complex matter, since it is made of the very stuff of ghosts. Power is an abstract, immaterial notion; yet at the same time it is deeply present, infiltrated among bodies, gazes and words. Following our research on the materiality of the virtual, we went to the end of the world to understand its entrails. Once the screen had been gutted, the earth took us in again. And on entering, we realised that the virtual violence we see on screens comes from the bleeding extractivism of the caverns. The resulting installation was a floating, encircled space where, through vibration and fluid image, we invited the stones to sing."], "nucleo": ["Pieza creada para la exposición FREE en Konvent. Conectaba la zona de aftercare con los baños, dos espacios ligados a nuestros cuerpos y a los lugares de encuentro.\n\nUna escultura hinchable que nos lleva hacia lo más orgánico: nos hace sentir la propia respiración y nos invita a formar parte de algo más grande que nosotros. Una reflexión sobre las colectividades como embriones que crecen, habitan, transmutan, se extienden y transitan entre espacios y cuerpos.", "A piece created for the FREE exhibition at Konvent. It connected the aftercare area with the toilets, two spaces tied to our bodies and to places of encounter.\n\nAn inflatable sculpture that leads us towards the most organic: it makes us feel our own breathing and invites us to be part of something bigger than ourselves. A reflection on collectivities as embryos that grow, inhabit, transmute, spread and move between spaces and bodies."], "g": ["El globo se hinchaba con el calor de un horno donde el colectivo libanés The Great Oven cocinaba la comida que después se servía en el festival.\n\nCon Jofre Oliveres diseñamos y construimos la pieza, pensada para ser alimentada por el horno, también construido para la ocasión.", "The balloon was inflated by the heat of an oven where the Lebanese collective The Great Oven cooked the food that was later served at the festival.\n\nWith Jofre Oliveres we designed and built the piece, conceived to be fed by the oven, also built for the occasion."], "playful": ["Esta acción de crear un tanque hinchable e instalarlo en el espacio público habla de la perpetuación de la violencia en la educación y en la vida de los niños y niñas de nuestra sociedad.\n\nJunto con Jofre Oliveres hemos diseñado esta pieza, que recuerda a un juguete aparentemente inocente, de esos que ayudan a perpetuar los roles de género y la utilización de simbologías bélicas en la educación.", "This action of creating an inflatable tank and installing it in public space speaks of the perpetuation of violence in the education and lives of the boys and girls of our society.\n\nTogether with Jofre Oliveres we designed this piece, which resembles an apparently innocent toy, one of those that help perpetuate gender roles and the use of war symbolism in education."], "forma-falsa": ["Forma falsa es un proyecto de investigación artística sobre la relación entre paisaje, escenografía y percepción. Combina un archivo videográfico de paisaje con la construcción de paisajes artificiales en miniatura dentro de una pecera, y manipula la luz, el agua y la composición espacial para explorar la frontera entre realidad y ficción.\n\nEl proyecto incluye también materiales escultóricos, como unas fuentes de cerámica de las que brota agua. Esta agua en movimiento se graba en directo y sirve para construir las imágenes visuales analógicas, de modo que toda la pieza se convierte en una instalación analógica que construye la imagen en directo. La pecera y las esculturas van microfonadas.", "Forma falsa is an artistic research project on the relationship between landscape, scenography and perception. It combines a video archive of landscape with the construction of artificial miniature landscapes inside a fish tank, and manipulates light, water and spatial composition to explore the border between reality and fiction.\n\nThe project also includes sculptural materials, such as ceramic fountains from which water flows. This moving water is recorded live and used to build the analogue visual images, so that the whole piece becomes an analogue installation that builds the image live. The fish tank and the sculptures are fitted with microphones."], "cortexxx": ["Cortexxx es una propuesta que parte de la observación del paisaje: una investigación en torno al territorio para elaborar un archivo de material videográfico y plástico. Surge de la necesidad de documentar, habitar y reimaginar los paisajes que nos han sido arrebatados, y de replantear cómo queremos relacionarnos con ellos.\n\nEl proyecto empezó en 2023 con residencias en el espacio artístico La Provience, en L'Ille-sur-Têt (Cataluña Norte), y en el espacio de creación Suralita, en Mallorca, junto con la artista sonora Valentina Risi / Coconauta.\n\nEste proyecto ha ido evolucionando y una de sus vertientes es la participación, con visuals, en Konvent Klub: el proyecto de clubbing itinerante de Konvent, en Cal Rosal (Berguedà). ", "Cortexxx is a piece that starts from the observation of landscape: research around the territory to build an archive of video and plastic material. It stems from the need to document, inhabit and reimagine the landscapes that have been taken from us, and to rethink how we want to relate to them.\n\nThe project began in 2023 with residencies at the art space La Provience, in L'Ille-sur-Têt (Northern Catalonia), and at the creation space Suralita, in Mallorca, together with the sound artist Valentina Risi / Coconauta.\n\nThe project has kept evolving, and one of its strands is taking part, with visuals, in Konvent Klub: Konvent's itinerant clubbing project, in Cal Rosal (Berguedà). "], "batec-memoria": ["Una experiencia poética y visual itinerante, inspirada en Gaudí, que invita a redescubrir el latido de la ciudad a través de la luz, la música y la memoria compartida. Concebida para el espacio público y abierta a todos los públicos, despliega un viaje sensorial y onírico con proyecciones en gran formato, elementos naturales y orgánicos, música y narración en directo.\n\nLas escenas, como un trencadís en transformación constante, evocan una ciudad viva que respira al ritmo de sus historias, de sus habitantes y de su pasado compartido.\n\nHe diseñado y construido los seis vestuarios hinchables que acompañan la carroza.", "An itinerant poetic and visual experience, inspired by Gaudí, that invites us to rediscover the pulse of the city through light, music and shared memory. Conceived for public space and open to all audiences, it unfolds a sensory, dreamlike journey with large-format projections, natural and organic elements, and live music and narration.\n\nThe scenes, like a constantly transforming trencadís (broken-tile mosaic), evoke a living city that breathes to the rhythm of its stories, its inhabitants and its shared past.\n\nI designed and built the six inflatable costumes that accompany the float."]}, WT={"esc": [{"t": "Escenografía y vestuario", "lead": "Espacios y cuerpos vestidos para la escena: piezas escultóricas que los intérpretes habitan y ponen en movimiento.", "p": "Diseño y construyo escenografía y vestuario para compañías de teatro visual, danza, circo y calle. Parto del collage, de la materia y del cuerpo para llegar a objetos escénicos, y acompaño el proceso de creación desde el primer boceto hasta el taller. He trabajado con Insectotròpics, Monte Isla, Mucha Muchacha, Col·lectiu Las Huecas, Escarlata Circus y Alba Ramió i Güell, en festivales y teatros como FiraTàrrega, el Grec, el Centro Dramático Nacional o Temporada Alta."}, {"t": "Scenography & costume", "lead": "Spaces and bodies dressed for the stage: sculptural pieces that performers inhabit and set in motion.", "p": "I design and build scenography and costumes for visual theatre, dance, circus and street companies. I start from collage, matter and the body to arrive at stage objects, and I accompany the creative process from the first sketch to the workshop. I have worked with Insectotròpics, Monte Isla, Mucha Muchacha, Col·lectiu Las Huecas, Escarlata Circus and Alba Ramió i Güell, at festivals and theatres such as FiraTàrrega, the Grec, the Centro Dramático Nacional or Temporada Alta."}], "ins": [{"t": "Instalaciones e inflables", "lead": "Escultura hinchable e instalaciones de gran formato, para el espacio público y para salas de exposición.", "p": "Trabajo con poliéster cosido y aire a escala del cuerpo y de la colectividad: Núcleo, una pieza orgánica que conectaba dos espacios de encuentro; G, un globo alimentado por el calor de un horno; Playful Invasion, una pieza en el espacio público que habla de la violencia normalizada. Es un mundo aparte de la escenografía: aquí el objeto es la obra."}, {"t": "Installations & inflatables", "lead": "Inflatable sculpture and large-format installations, for public space and exhibition halls.", "p": "I work with sewn polyester and air, at the scale of the body and of the collective: Núcleo, an organic piece that connected two meeting spaces; G, a balloon powered by the heat of an oven; Playful Invasion, a piece in public space that speaks about normalised violence. It is a world apart from scenography: here the object is the work."}], "vis": [{"t": "Visuals / VJ", "lead": "Imagen en movimiento trabajada en directo: el vídeo como materia plástica que se manipula al momento.", "p": "Trabajo con visuals analógicos en directo e imágenes en movimiento, a partir del paisaje y del archivo. Son piezas pensadas para conciertos, performances y salas: la imagen se construye y se transforma en tiempo real, en diálogo con el sonido y el espacio."}, {"t": "Visuals / VJ", "lead": "Moving image worked live: video as a plastic material manipulated in the moment.", "p": "I work with live analogue visuals and moving images, drawing on landscape and archive. They are pieces conceived for concerts, performances and venues: the image is built and transformed in real time, in dialogue with sound and space."}], "urati": [{"t": "Urati Laboratori", "lead": "Un laboratorio de investigación a medio camino entre las artes teatrales y visuales (2019–2025).", "p": "Urati Laboratori fue un proyecto colectivo centrado en la creación de instalaciones escénicas de investigación larga, con conceptos comunes como la virtualidad, el hábitat, la sensorialidad y la materialidad. Mi papel fue la parte visual y la realización plástica de las piezas. Es un proyecto finalizado, y aquí queda recogido todo el recorrido."}, {"t": "Urati Laboratori", "lead": "A research laboratory halfway between the performing and visual arts (2019–2025).", "p": "Urati Laboratori was a collective project focused on creating stage installations based on long-term research, with shared concepts such as virtuality, habitat, sensoriality and materiality. My role was the visual side and the plastic realisation of the pieces. It is a finished project, and here is the whole journey."}]}, XT=[["Escenografia i vestuari", "Escenografía y vestuario", "Scenography & costume"], ["Instal·lació / inflable", "Instalación / hinchable", "Installation / inflatable"], ["<div class=\"lbl\">Crèdits</div>", "<div class=\"lbl\">Créditos</div>", "<div class=\"lbl\">Credits</div>"], ["<h2>Full de sala</h2>", "<h2>Programa de mano</h2>", "<h2>Programme</h2>"], ["<h2>Altres projectes</h2>", "<h2>Otros proyectos</h2>", "<h2>Other projects</h2>"], ["Direcció · Il·luminació · So · Producció · Fotografies…<br>(aquí van tots els crèdits, com al portfoli)", "Dirección · Iluminación · Sonido · Producción · Fotografías…<br>(aquí van todos los créditos, como en el porfolio)", "Direction · Lighting · Sound · Production · Photographs…<br>(all credits go here, as in the portfolio)"], ["Amb el suport de ICEC, Konventpuntzero, Fabra i Coats, Convent de les Arts d'Alcover i FiraTàrrega", "Con el apoyo de ICEC, Konventpuntzero, Fabra i Coats, Convent de les Arts d'Alcover y FiraTàrrega", "With the support of ICEC, Konventpuntzero, Fabra i Coats, Convent de les Arts d'Alcover and FiraTàrrega"], ["Des de 2020", "Desde 2020", "Since 2020"], ["Mucha Muchacha a Vimeo ↗", "Mucha Muchacha en Vimeo ↗", "Mucha Muchacha on Vimeo ↗"], ["Programa de mà · Condeduque, Madrid (feb. 2026)", "Programa de mano · Condeduque, Madrid (feb. 2026)", "Programme · Condeduque, Madrid (Feb. 2026)"], ["Temporada Alta 2026 · programa de mà", "Temporada Alta 2026 · programa de mano", "Temporada Alta 2026 · programme"], ["Programa de mà · CDN, Teatro Valle-Inclán (oct.–nov. 2025)", "Programa de mano · CDN, Teatro Valle-Inclán (oct.–nov. 2025)", "Programme · CDN, Teatro Valle-Inclán (Oct.–Nov. 2025)"], ["Programa de mà · temporada 25–26", "Programa de mano · temporada 25–26", "Programme · 2025–26 season"], ["Llum BCN · programa de mà", "Llum BCN · programa de mano", "Llum BCN · programme"], ["amb Jofre Oliveres", "con Jofre Oliveres", "with Jofre Oliveres"], ["Projecte propi", "Proyecto propio", "Own project"], ["Exposició FREE", "Exposición FREE", "FREE exhibition"], ["m-r\">Disseny i construcció d'escenografia<", "m-r\">Diseño y construcción de escenografía<", "m-r\">Set design and construction<"], ["m-r\">Escenografia<", "m-r\">Escenografía<", "m-r\">Scenography<"], ["m-r\">Disseny i construcció de vestuari<", "m-r\">Diseño y construcción de vestuario<", "m-r\">Costume design and construction<"], ["m-r\">Escenografia, utillatge i vestuari<", "m-r\">Escenografía, utilería y vestuario<", "m-r\">Scenography, props and costume<"], ["m-r\">Disseny de vestuari<", "m-r\">Diseño de vestuario<", "m-r\">Costume design<"], ["m-r\">Vestuari i direcció d'art film 360°<", "m-r\">Vestuario y dirección de arte del film 360°<", "m-r\">Costume and art direction of the 360° film<"], ["m-r\">Disseny i construcció dels vestuaris inflables<", "m-r\">Diseño y construcción de los vestuarios hinchables<", "m-r\">Design and construction of the inflatable costumes<"], ["m-r\">Escultura inflable<", "m-r\">Escultura hinchable<", "m-r\">Inflatable sculpture<"], ["m-r\">Escultura inflable a l'espai públic<", "m-r\">Escultura hinchable en el espacio público<", "m-r\">Inflatable sculpture in public space<"], ["m-r\">Instal·lació lumínica<", "m-r\">Instalación lumínica<", "m-r\">Light installation<"], ["m-r\">Visuals analògics i treball de paisatge<", "m-r\">Visuals analógicos y trabajo de paisaje<", "m-r\">Analogue visuals and landscape work<"], ["m-r\">Visuals en directe, versió club<", "m-r\">Visuals en directo, versión club<", "m-r\">Live visuals, club version<"], ["m-r\">Realització plàstica i dibuix<", "m-r\">Realización plástica y dibujo<", "m-r\">Plastic realisation and drawing<"], ["m-r\">Realització i concepte plàstic<", "m-r\">Realización y concepto plástico<", "m-r\">Plastic realisation and concept<"], ["m-r\">Escenografia i disseny gràfic<", "m-r\">Escenografía y diseño gráfico<", "m-r\">Scenography and graphic design<"], ["m-r\">Escenografia i art visual<", "m-r\">Escenografía y arte visual<", "m-r\">Scenography and visual art<"], ["m-r\">Escenografia i vídeo<", "m-r\">Escenografía y vídeo<", "m-r\">Scenography and video<"], ["Estrena a FiraTàrrega · Espectacle en gira", "Estreno en FiraTàrrega · Espectáculo en gira", "Premiere at FiraTàrrega · Show on tour"], ["Grec 2024, Mercat de les Flors · La Mutant (València) · Festival TNT (Terrassa)", "Grec 2024, Mercat de les Flors · La Mutant (Valencia) · Festival TNT (Terrassa)", "Grec 2024, Mercat de les Flors · La Mutant (Valencia) · TNT Festival (Terrassa)"], ["Estrena a Temporada Alta, Banyoles · Espectacle en gira", "Estreno en Temporada Alta, Banyoles · Espectáculo en gira", "Premiere at Temporada Alta, Banyoles · Show on tour"], ["Konvent, Cal Rosal, exposició FREE (setembre 2024)", "Konvent, Cal Rosal, exposición FREE (septiembre 2024)", "Konvent, Cal Rosal, FREE exhibition (September 2024)"], ["Festival The Banket, Konvent, Cal Rosal (agost 2022)", "Festival The Banket, Konvent, Cal Rosal (agosto 2022)", "The Banket Festival, Konvent, Cal Rosal (August 2022)"], ["Carrers, places i patis de Covilhã, Portugal (2021)", "Calles, plazas y patios de Covilhã, Portugal (2021)", "Streets, squares and courtyards in Covilhã, Portugal (2021)"], ["Club Aura, Casa Montjuïc (Barcelona) · Església de Cal Vidal (Berguedà) · Festival Magmàtica Poesia (Olot)", "Club Aura, Casa Montjuïc (Barcelona) · Iglesia de Cal Vidal (Berguedà) · Festival Magmàtica Poesia (Olot)", "Club Aura, Casa Montjuïc (Barcelona) · Cal Vidal Church (Berguedà) · Magmàtica Poesia Festival (Olot)"], ["MS Stubnitz (Hamburg) · Sameheads (Berlín) · Submarino (Reus) · La Deskomunal (Barcelona) · Antic Teatre · Museu del Ciment (Konvent Circ) · Sorotech", "MS Stubnitz (Hamburgo) · Sameheads (Berlín) · Submarino (Reus) · La Deskomunal (Barcelona) · Antic Teatre · Museo del Cemento (Konvent Circ) · Sorotech", "MS Stubnitz (Hamburg) · Sameheads (Berlin) · Submarino (Reus) · La Deskomunal (Barcelona) · Antic Teatre · Cement Museum (Konvent Circ) · Sorotech"], ["Fabra i Coats i Mercat de les Flors, Festival Sâlmon (gener 2019) · Teatre l'Artesà, El Prat (octubre 2019) · Konvent (juny 2020)", "Fabra i Coats y Mercat de les Flors, Festival Sâlmon (enero 2019) · Teatre l'Artesà, El Prat (octubre 2019) · Konvent (junio 2020)", "Fabra i Coats and Mercat de les Flors, Sâlmon Festival (January 2019) · Teatre l'Artesà, El Prat (October 2019) · Konvent (June 2020)"], ["Sala Muncunill, Festival TNT, Terrassa (setembre 2021)", "Sala Muncunill, Festival TNT, Terrassa (septiembre 2021)", "Sala Muncunill, TNT Festival, Terrassa (September 2021)"], ["El Born CCM, Festival Grec (juliol 2022) · Festival Inund'art, Girona (maig 2024)", "El Born CCM, Festival Grec (julio 2022) · Festival Inund'art, Girona (mayo 2024)", "El Born CCM, Grec Festival (July 2022) · Inund'art Festival, Girona (May 2024)"], ["Sala Atrium, beca Despertalab de Nau Ivanow (maig 2023)", "Sala Atrium, beca Despertalab de Nau Ivanow (mayo 2023)", "Sala Atrium, Despertalab grant from Nau Ivanow (May 2023)"], ["Fundació Joan Brossa, programa En Residència (maig–juliol 2023)", "Fundació Joan Brossa, programa En Residència (mayo–julio 2023)", "Fundació Joan Brossa, En Residència programme (May–July 2023)"], ["El Graner, Festival Boombeta (juliol 2023) · Castell de Montjuïc, Viu Montjuïc (octubre 2023) · Centre Cívic Casa del Rellotge (novembre 2023) · Biblioteca Francesc Candel (gener 2024)", "El Graner, Festival Boombeta (julio 2023) · Castell de Montjuïc, Viu Montjuïc (octubre 2023) · Centre Cívic Casa del Rellotge (noviembre 2023) · Biblioteca Francesc Candel (enero 2024)", "El Graner, Boombeta Festival (July 2023) · Castell de Montjuïc, Viu Montjuïc (October 2023) · Centre Cívic Casa del Rellotge (November 2023) · Biblioteca Francesc Candel (January 2024)"], ["Fundació Joan Brossa, Barcelona (febrer 2025)", "Fundació Joan Brossa, Barcelona (febrero 2025)", "Fundació Joan Brossa, Barcelona (February 2025)"], ["L'Animal a l'esquena, Celrà · Festival Això al poble no li agradarà (maig 2025)", "L'Animal a l'esquena, Celrà · Festival Això al poble no li agradarà (mayo 2025)", "L'Animal a l'esquena, Celrà · Festival Això al poble no li agradarà (May 2025)"], ["Contacte per a directes →", "Contacto para directos →", "Contact for live shows →"], ["projecte finalitzat", "proyecto finalizado", "finished project"], ["Un laboratori de recerca a mig camí de les arts teatrals i visuals, inspirat en els uratis: criatures de les mascarades populars, «escenografies del salvatge».", "Un laboratorio de investigación a medio camino entre las artes teatrales y visuales, inspirado en los uratis: criaturas de las mascaradas populares, «escenografías de lo salvaje».", "A research laboratory halfway between the performing and visual arts, inspired by the uratis: creatures of popular masquerades, \"scenographies of the wild\"."], ["Un laboratori d'investigació enfocat en la creació des de l'àmbit escenogràfic, amb processos de creació llargs on l'objectiu no és presentar propostes tancades sinó investigar a partir de conceptes comuns: virtualitat, hàbitat, sensorialitat i materialitat.", "Un laboratorio de investigación enfocado en la creación desde el ámbito escenográfico, con procesos de creación largos donde el objetivo no es presentar propuestas cerradas sino investigar a partir de conceptos comunes: virtualidad, hábitat, sensorialidad y materialidad.", "A research laboratory focused on creation from the field of scenography, with long creative processes where the aim is not to present closed proposals but to investigate from shared concepts: virtuality, habitat, sensoriality and materiality."], ["El meu paper va ser la part visual i la realització plàstica de les instal·lacions. Projecte començat i finalitzat: aquí hi ha tot el recorregut, en ordre cronològic.", "Mi papel fue la parte visual y la realización plástica de las instalaciones. Proyecto empezado y finalizado: aquí está todo el recorrido, en orden cronológico.", "My role was the visual side and the plastic realisation of the installations. A project started and finished: here is the whole journey, in chronological order."], ["Urati Laboratori som:", "Urati Laboratori somos:", "We are Urati Laboratori:"], ["Concepte, text, llum i vídeo", "Concepto, texto, luz y vídeo", "Concept, text, lighting and video"], ["So i tecnologia", "Sonido y tecnología", "Sound and technology"], ["Escenografia i art visual", "Escenografía y arte visual", "Scenography and visual art"], ["<h2 style=\"margin-top:36px\">Projectes</h2>", "<h2 style=\"margin-top:36px\">Proyectos</h2>", "<h2 style=\"margin-top:36px\">Projects</h2>"], [">Docència i mediació<", ">Docencia y mediación<", ">Teaching and mediation<"], ["Taller «Imaginació amplificada» — CCCB (2023–24)", "Taller «Imaginación amplificada» — CCCB (2023–24)", "Workshop \"Amplified Imagination\" — CCCB (2023–24)"], ["Culturnautes 2023: taller «IA: Imaginació ampliada» — CCCB", "Culturnautes 2023: taller «IA: Imaginación ampliada» — CCCB", "Culturnautes 2023: workshop \"AI: Expanded Imagination\" — CCCB"], ["EN RESiDÈNCiA (14a ed.) — Institut Escola Eixample (2022–23)", "EN RESiDÈNCiA (14.ª ed.) — Institut Escola Eixample (2022–23)", "EN RESiDÈNCiA (14th ed.) — Institut Escola Eixample (2022–23)"], ["<span>Escenògrafa</span>", "<span>Escenógrafa</span>", "<span>Scenographer</span>"], ["<span>Figurinista</span>", "<span>Figurinista</span>", "<span>Costume designer</span>"], ["<span>Artista visual · VJ</span>", "<span>Artista visual · VJ</span>", "<span>Visual artist · VJ</span>"], ["El meu treball es desenvolupa entre la plàstica escènica i les arts visuals. Treballo des del disseny i la conceptualització fins a la realització de les peces en les quals estic involucrada.", "Mi trabajo se desarrolla entre la plástica escénica y las artes visuales. Trabajo desde el diseño y la conceptualización hasta la realización de las piezas en las que estoy involucrada.", "My work sits between stage plastic arts and the visual arts. I work from design and conceptualisation through to the making of the pieces I am involved in."], ["La meva pràctica al llarg dels anys s'ha anat desenvolupant des de les exploracions gràfiques del collage i la pintura, i ha evolucionat cap a un treball escultòric i, posteriorment, escènic. Això m'ha portat a desenvolupar part de la meva obra en contextos performatius, entenent l'escenografia i el vestuari com a peces escultòriques. El meu pas per la Universitat de Belles Arts i l'Institut del Teatre ha contribuït a consolidar aquests dos conceptes.", "Mi práctica a lo largo de los años se ha ido desarrollando desde las exploraciones gráficas del collage y la pintura, y ha evolucionado hacia un trabajo escultórico y, posteriormente, escénico. Esto me ha llevado a desarrollar parte de mi obra en contextos performativos, entendiendo la escenografía y el vestuario como piezas escultóricas. Mi paso por la Universidad de Bellas Artes y el Institut del Teatre ha contribuido a consolidar estos dos conceptos.", "Over the years my practice has developed from the graphic explorations of collage and painting, and has evolved towards sculptural work and, later, stage work. This has led me to develop part of my work in performative contexts, understanding scenography and costume as sculptural pieces. My time at the Faculty of Fine Arts and the Institut del Teatre has helped consolidate these two ideas."], ["Actualment em defineixo com a escenògrafa i treballo amb companyies de teatre visual i dansa. Desenvolupo una línia pròpia d'escultura inflable i treballo amb visuals analògics en directe i imatges en moviment.", "Actualmente me defino como escenógrafa y trabajo con compañías de teatro visual y danza. Desarrollo una línea propia de escultura hinchable y trabajo con visuals analógicos en directo e imágenes en movimiento.", "I currently define myself as a scenographer and I work with visual theatre and dance companies. I am developing my own line of inflatable sculpture and I work with live analogue visuals and moving images."], ["</i>Estudis</h3>", "</i>Estudios</h3>", "</i>Education</h3>"], ["</i>Companyies</h3>", "</i>Compañías</h3>", "</i>Companies</h3>"], ["</i>Llocs on he treballat</h3>", "</i>Lugares donde he trabajado</h3>", "</i>Places I have worked</h3>"], ["</i>Docència</h3>", "</i>Docencia</h3>", "</i>Teaching</h3>"], ["</i>Exposicions i performances</h3>", "</i>Exposiciones y performances</h3>", "</i>Exhibitions and performances</h3>"], ["</i>Descàrregues</h3>", "</i>Descargas</h3>", "</i>Downloads</h3>"], ["</i>Contacte</h3>", "</i>Contacto</h3>", "</i>Contact</h3>"], ["Títol Superior en Art Dramàtic, Escenografia", "Título Superior en Arte Dramático, Escenografía", "Higher Degree in Dramatic Art, Scenography"], ["Belles Arts, escultura", "Bellas Artes, escultura", "Fine Arts, sculpture"], ["Universitat de Barcelona", "Universidad de Barcelona", "University of Barcelona"], ["Pràctiques a l'estudi de Miet Warlop", "Prácticas en el estudio de Miet Warlop", "Internship at Miet Warlop's studio"], ["<small>Brussel·les</small>", "<small>Bruselas</small>", "<small>Brussels</small>"], ["CPO d'imatgeria festiva popular catalana", "CPO de imaginería festiva popular catalana", "CPO in Catalan popular festive imagery"], ["Formacions", "Formaciones", "Training"], ["Tèxtil per a teatre i cinema, tints naturals, titelles de gran format", "Textil para teatro y cine, tintes naturales, marionetas de gran formato", "Textiles for theatre and film, natural dyes, large-format puppets"], ["Mercat de les Flors (Grec), Fundació Joan Brossa, El Born CCM, El Graner, Sala Atrium, Antic Teatre, CCCB, Pl. Catalunya", "Mercat de les Flors (Grec), Fundació Joan Brossa, El Born CCM, El Graner, Sala Atrium, Antic Teatre, CCCB, Pl. Cataluña", "Mercat de les Flors (Grec), Fundació Joan Brossa, El Born CCM, El Graner, Sala Atrium, Antic Teatre, CCCB, Pl. Catalunya"], ["<b>Catalunya</b>", "<b>Cataluña</b>", "<b>Catalonia</b>"], ["<b>Internacional</b>", "<b>Internacional</b>", "<b>International</b>"], ["Porto (FITEI) · Covilhã · Frankfurt · Budapest (Sziget) · Taipei · Enschede · Groningen · Brussel·les", "Oporto (FITEI) · Covilhã · Fráncfort · Budapest (Sziget) · Taipéi · Enschede · Groninga · Bruselas", "Porto (FITEI) · Covilhã · Frankfurt · Budapest (Sziget) · Taipei · Enschede · Groningen · Brussels"], ["CCCB (tallers amb IA) · Institut Escola Eixample (EN RESiDÈNCiA) · Institut Severo Ochoa", "CCCB (talleres con IA) · Institut Escola Eixample (EN RESiDÈNCiA) · Institut Severo Ochoa", "CCCB (AI workshops) · Institut Escola Eixample (EN RESiDÈNCiA) · Institut Severo Ochoa"], ["<p class=\"ab2-sel\">Selecció</p>", "<p class=\"ab2-sel\">Selección</p>", "<p class=\"ab2-sel\">Selection</p>"], ["Instal·lació lumínica, Barcelona","Instalación lumínica, Barcelona","Light installation, Barcelona"], ["Performance audiovisual ·","Performance audiovisual ·","Audiovisual performance ·"], ["Performance amb Insectotròpics","Performance con Insectotròpics","Performance with Insectotròpics"], ["Centre Cívic","Centro Cívico","Civic Centre"], ["Llista seleccionada", "Lista seleccionada", "Selected list"], ["[llista sencera de la web actual]", "[lista completa de la web actual]", "[full list from the current website]"], ["Portfoli escenografia 2026 (PDF) ↓", "Porfolio escenografía 2026 (PDF) ↓", "Scenography portfolio 2026 (PDF) ↓"]], PROT=["Alba Ramió i Güell", "Fabra i Coats"];
+const li=()=>LANG==='es'?0:1;
+const XS=XT.slice().sort((a,b)=>b[0].length-a[0].length);
+function dsc(id){const base=DESC[id];if(LANG==='ca'||!DT[id]||!base)return base;const t=DT[id][li()];const m=base.match(/(\n\n)?(<a [^>]*>[^<]*<\/a>)\s*$/);return m?t+(m[1]?'\n\n':'')+m[2]:t;}
+function cred(id){const s=CRED[id];if(LANG==='ca'||!s)return s;return s.split('<br>').map(l=>{const m=l.match(/^<b>(.*?):<\/b> ?(.*)$/);if(!m)return l;const r=RL[m[1]]?RL[m[1]][li()]:m[1];let v=m[2];if(CV[v])v=CV[v][li()];else{PROT.forEach((p,i)=>{v=v.split(p).join('\u0001'+i+'\u0002')});v=v.split(' i ').join(LANG==='es'?' y ':' and ');PROT.forEach((p,i)=>{v=v.split('\u0001'+i+'\u0002').join(p)});}return '<b>'+r+':</b> '+v;}).join('<br>');}
+const tw=(k,f)=>LANG==='ca'?WORLDS[k][f]:WT[k][li()][f];
+function i18n(h){XS.forEach(([c,e,n])=>{h=h.split(c).join(li()?n:e)});return h;}
+function render(){
+  const r=location.hash.replace('#','')||'/', t=T[LANG];
+  let html='', on=r;
+  if(r==='/') html=home();
+  else if(r==='/escenografia') html=list('esc',t.esc,'Escenografia i vestuari per a companyies de teatre visual, dansa, circ i carrer. Disseny i construcció.');
+  else if(r==='/visuals') html=visuals();
+  else if(r==='/instalacions') html=list('ins',t.ins,'Escultura inflable i instal·lacions: peces que es poden habitar i transitar.');
+  else if(r==='/urati') html=urati();
+  else if(r==='/trajectoria') html=timeline();
+  else if(r==='/sobre') html=about();
+  else if(r==='/projectes'){html=allProjects();on='/';}
+  else if(r.startsWith('/p/')){html=project(r.slice(3));const p=P.find(x=>x.id===r.slice(3));on=p?(p.urati?'/urati':{esc:'/escenografia',vis:'/visuals',ins:'/instalacions'}[p.type]):'/';}
+  nav(on);
+  document.body.classList.toggle('is-home',r==='/');
+  document.getElementById('app').innerHTML=LANG==='ca'?html:i18n(html);
+  window.scrollTo(0,0);
+  autoVideos();
+  fixMos();
+  document.querySelectorAll('.pj-mos img,.pj-mos video').forEach(x=>{x.addEventListener('load',fixMos);x.addEventListener('loadedmetadata',fixMos)});
+}
+function fixMos(){
+  document.querySelectorAll('.pj-mos').forEach(m=>{
+    if(innerWidth<=760){m.style.gridTemplateColumns='';return}
+    const fs=[...m.querySelectorAll('.stk figure')],big=m.querySelector(':scope>figure'); if(!fs.length||!big) return;
+    const ra=e=>{const x=e.querySelector('img,video');if(!x)return 1.5;return x.naturalWidth&&x.naturalHeight?x.naturalWidth/x.naturalHeight:(x.videoWidth&&x.videoHeight?x.videoWidth/x.videoHeight:1.5)};
+    const cap=fs[0].querySelector('figcaption'); if(!cap) return;
+    const cs=getComputedStyle(cap),C=cap.offsetHeight+(parseFloat(cs.marginTop)||0)+(parseFloat(cs.marginBottom)||0);
+    const g=12,T=m.clientWidth,n=fs.length,sum=fs.reduce((a,e)=>a+1/ra(e),0),r2=ra(big);
+    const w=((T-g)/r2+C-n*C-(n-1)*g)/(sum+1/r2);
+    if(w>60&&T-g-w>60) m.style.gridTemplateColumns=w+'px 1fr';
+  });
+}
+window.addEventListener('resize',fixMos);
+
+function autoVideos(){
+  const vs=document.querySelectorAll('video.gv'); if(!vs.length) return;
+  if(window.__vio) window.__vio.disconnect();
+  const io=window.__vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.dataset.paused)v.play().catch(()=>{})}else v.pause()}),{threshold:.35});
+  vs.forEach(v=>{v.muted=true;io.observe(v);v.onclick=()=>{if(v.paused){v.dataset.paused='';v.play()}else{v.dataset.paused='1';v.pause()}}});
+}
+window.addEventListener('hashchange',render);
+render();
+</script>
+</body>
+</html>
