@@ -443,6 +443,12 @@
   .ring{height:calc(100vh - 23px)!important}
 
   header{padding:2px 28px!important}
+  /* nevulosa al passar per sobre del menú */
+  header nav a,header .logo,header .lang button,header .lang a{position:relative;transition:text-shadow .25s}
+  header nav a::before,header .logo::before{content:"";position:absolute;left:-18px;right:-18px;top:-9px;bottom:-9px;background:radial-gradient(ellipse at center,rgba(255,255,255,.95) 0,rgba(255,255,255,.6) 38%,rgba(255,255,255,0) 72%);filter:blur(5px);opacity:0;transition:opacity .3s;z-index:-1;pointer-events:none}
+  header nav a:hover::before,header .logo:hover::before{opacity:1}
+  @media(hover:none){header nav a::before,header .logo::before{display:none}}
+  .ring{height:calc(100vh - 26px)!important}
   .ring{height:calc(100vh - 26px)!important}
 
   /* ---- MÒBIL ---- */
