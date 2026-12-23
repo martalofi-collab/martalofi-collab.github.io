@@ -454,6 +454,11 @@
   .pj.nocap .pj-pair{gap:8px}
   @media(min-width:900px){.pj.nocap .pj-pair{margin-left:-24px;margin-right:-24px}}
   .ring{height:calc(100vh - 26px)!important}
+  /* sense numeració a fotos, vídeos i targetes de secció */
+  .pj figcaption{display:none!important;margin:0!important}
+  .big .cap>span:first-child{display:none!important}
+  .big .cap{grid-template-columns:1fr auto!important}
+  @media(max-width:760px){.big .cap{grid-template-columns:1fr!important}}
   /* ---- MÒBIL ---- */
   .ring{height:calc(100vh - var(--hh,26px))!important}
   @media(max-width:760px){
