@@ -521,6 +521,17 @@
     .lang button{font-size:13px!important;padding:2px 4px!important}
   }
   @media(max-width:760px){.ring .ri,.ring .ri img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}}
+
+  /* ---- moviment a les fotos de categoria (cursor i dit) ---- */
+  .big a img{transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .2s!important}
+  .big .cap b{transition:transform .35s ease}
+  .big .cap b::after{content:" →";display:inline-block;opacity:0;transform:translateX(-10px);transition:opacity .3s,transform .35s}
+  .big a:hover img,.big a.on img,.big a:focus-visible img{transform:scale(1.09)}
+  .big a:hover .cap b,.big a.on .cap b{transform:translateY(-4px)}
+  .big a:hover .cap b::after,.big a.on .cap b::after{opacity:1;transform:translateX(0)}
+  .big a.on .cap,.big a.on::after{opacity:1}
+  .big a{-webkit-tap-highlight-color:transparent}
+  @media(prefers-reduced-motion:reduce){.big a:hover img,.big a.on img{transform:none}}
 </style>
 </head>
 <body>
@@ -679,6 +690,15 @@ document.addEventListener('touchend',e=>{if(!TS)return;const s=TS;TS=null;
   if(TI)TT=setTimeout(()=>ringShow(null),6000)},{passive:false});
 document.addEventListener('touchcancel',()=>{TS=null;ringShow(null)});
 document.addEventListener('contextmenu',e=>{if(ringMob()&&e.target.closest&&e.target.closest('.ri'))e.preventDefault()});
+/* ---------- moviment de les targetes amb el dit ---------- */
+let BIG=null,BIGT=0;
+function bigOn(a){if(a===BIG)return;if(BIG)BIG.classList.remove('on');BIG=a;if(a)a.classList.add('on')}
+function bigTouch(e){const f=e.touches[0];const el=document.elementFromPoint(f.clientX,f.clientY);clearTimeout(BIGT);bigOn(el&&el.closest?el.closest('.big a'):null)}
+function bigEnd(){clearTimeout(BIGT);BIGT=setTimeout(()=>bigOn(null),500)}
+document.addEventListener('touchstart',bigTouch,{passive:true});
+document.addEventListener('touchmove',bigTouch,{passive:true});
+document.addEventListener('touchend',bigEnd,{passive:true});
+document.addEventListener('touchcancel',bigEnd,{passive:true});
 function ringWheel(e){e.preventDefault();ROT-=e.deltaY/420;}
 let CAP=null;
 function ringCap(t,el,y){const c=document.getElementById('dcap');if(!c)return;c.textContent=t||'';c.style.cssText='';CAP=null;
