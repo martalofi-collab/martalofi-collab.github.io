@@ -532,6 +532,11 @@
   .big a.on .cap,.big a.on::after{opacity:1}
   .big a{-webkit-tap-highlight-color:transparent}
   @media(prefers-reduced-motion:reduce){.big a:hover img,.big a.on img{transform:none}}
+  @media(max-width:760px){
+    .ring.flat .rc a{margin:0!important;padding:6px 8px!important;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;transition:transform .2s,text-shadow .2s}
+    .ring.flat .rc a.sel{transform:scale(1.15);text-shadow:0 0 14px #25e30c,0 0 2px #25e30c}
+    .ri{transition:opacity .25s}
+  }
 </style>
 </head>
 <body>
@@ -699,6 +704,21 @@ document.addEventListener('touchstart',bigTouch,{passive:true});
 document.addEventListener('touchmove',bigTouch,{passive:true});
 document.addEventListener('touchend',bigEnd,{passive:true});
 document.addEventListener('touchcancel',bigEnd,{passive:true});
+/* ---------- paraules de la roda amb el dit (mòbil) ---------- */
+let RS=null,RCT=0;
+const RCAT={'#/escenografia':'esc','#/instalacions':'ins','#/visuals':'vis','#/urati':'urati'};
+function rcSel(a){clearTimeout(RCT);document.querySelectorAll('.rc a.sel').forEach(x=>x.classList.remove('sel'));RHL=a?RCAT[a.getAttribute('href')]:null;if(a)a.classList.add('sel')}
+function rcAt(x,y){const e=document.elementFromPoint(x,y);return e&&e.closest?e.closest('.rc a'):null}
+document.addEventListener('touchstart',e=>{RS=null;if(!ringMob()||!e.target.closest||!e.target.closest('.ring')||e.touches.length>1)return;
+  const f=e.touches[0],a=rcAt(f.clientX,f.clientY);
+  if(a){ringShow(null);rcSel(a);RS={x:f.clientX,y:f.clientY,t:Date.now(),moved:false}}else rcSel(null)},{passive:true});
+document.addEventListener('touchmove',e=>{if(!RS)return;e.preventDefault();const f=e.touches[0];
+  if(Math.hypot(f.clientX-RS.x,f.clientY-RS.y)>8)RS.moved=true;
+  const a=rcAt(f.clientX,f.clientY);if(a&&!a.classList.contains('sel'))rcSel(a)},{passive:false});
+document.addEventListener('touchend',e=>{if(!RS)return;const s=RS;RS=null;
+  if(s.moved||Date.now()-s.t>350){e.preventDefault();RCT=setTimeout(()=>rcSel(null),4000)}},{passive:false});
+document.addEventListener('touchcancel',()=>{RS=null;rcSel(null)});
+window.addEventListener('hashchange',()=>{RS=null;clearTimeout(RCT);RHL=null});
 function ringWheel(e){e.preventDefault();ROT-=e.deltaY/420;}
 let CAP=null;
 function ringCap(t,el,y){const c=document.getElementById('dcap');if(!c)return;c.textContent=t||'';c.style.cssText='';CAP=null;
