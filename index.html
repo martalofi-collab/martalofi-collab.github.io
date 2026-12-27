@@ -664,12 +664,16 @@ function ringPlace(){
     el.style.opacity=dim?.12:flat?1:(.55+.45*d).toFixed(2);
     el._cx=x+base/2;el._cy=y+base/2;
     if(el===TI){const z=2.4,h=base*z/2,px=Math.min(W-h-6,Math.max(h+6,el._cx)),py=Math.min(H-h-6,Math.max(h+6,el._cy));el.style.transform=`translate(${px-base/2}px,${py-base/2}px) scale(${z})`;el.style.zIndex=400;el.style.opacity=1}
+    /* ampliació amb el cursor (ordinador) */
+    const hv=el!==TI&&!ringMob()&&matchMedia('(hover:hover)').matches&&el.matches(':hover');
+    el._z=(el._z||1)+((hv?1.6:1)-(el._z||1))*.18;
+    if(el!==TI&&el._z>1.005){el.style.transform=`translate(${x}px,${y}px) scale(${sc*el._z})`;if(hv){el.style.zIndex=400;el.style.opacity=1}}
     if(d>bd){bd=d;best=i}
   });
   const c=document.getElementById('rcount'); if(c)c.textContent=String(best+1).padStart(2,'0')+' — '+String(n).padStart(2,'0');
   return true;
 }
-function ringLoop(){cancelAnimationFrame(RAF);const f=()=>{if(!ringPlace()){RAF=0;return}if(!TI&&(!RP||HM==='flat'))ROT+=.0011;capPos();RAF=requestAnimationFrame(f)};RAF=requestAnimationFrame(f);}
+function ringLoop(){cancelAnimationFrame(RAF);const f=()=>{if(!ringPlace()){RAF=0;return}if(!TI&&!RP)ROT+=.0011;capPos();RAF=requestAnimationFrame(f)};RAF=requestAnimationFrame(f);}
 /* ---------- roda amb el dit (mòbil) ---------- */
 let TI=null,TS=null,TT=0;
 const ringMob=()=>matchMedia('(max-width:760px)').matches;
@@ -718,7 +722,7 @@ document.addEventListener('touchmove',e=>{if(!RS)return;e.preventDefault();const
 document.addEventListener('touchend',e=>{if(!RS)return;const s=RS;RS=null;
   if(s.moved||Date.now()-s.t>350){e.preventDefault();RCT=setTimeout(()=>rcSel(null),4000)}},{passive:false});
 document.addEventListener('touchcancel',()=>{RS=null;rcSel(null)});
-window.addEventListener('hashchange',()=>{RS=null;clearTimeout(RCT);RHL=null});
+window.addEventListener('hashchange',()=>{RP=false;RS=null;clearTimeout(RCT);RHL=null});
 function ringWheel(e){e.preventDefault();ROT-=e.deltaY/420;}
 let CAP=null;
 function ringCap(t,el,y){const c=document.getElementById('dcap');if(!c)return;c.textContent=t||'';c.style.cssText='';CAP=null;
